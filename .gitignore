@@ -1,0 +1,21 @@
+# Downloaded third-party raw datasets (see DATA_SOURCES.md)
+data/
+*.h5ad
+*.h5
+*.mtx.gz
+*.tsv.gz
+*.cif
+*.cif.gz
+
+# Environments & secrets
+.env
+.env.*
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db

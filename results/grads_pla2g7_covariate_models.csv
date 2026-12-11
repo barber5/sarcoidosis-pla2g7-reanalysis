@@ -1,0 +1,8 @@
+comparison,n_total,model,r_pla2g7_moore4,r_pla2g7_broad8,beta_group_sd,se_ols,p_ols,se_hc3,ci95_hc3_low,ci95_hc3_high,p_hc3
+Stage IV vs. Remitting (n=63),63,Unadjusted,0.7864,0.2915,1.1444,0.211,1.058e-06,0.2144,0.7158,1.5731,1.458e-06
+Stage IV vs. Remitting (n=63),63,Adjusted: Moore 4-gene score (SPP1/MMP9/CHI3L1/MARCKS),0.7864,0.2915,0.523,0.1677,0.002797,0.1586,0.2058,0.8402,0.001638
+Stage IV vs. Remitting (n=63),63,Adjusted: Broad myeloid 8-gene score,0.7864,0.2915,1.0976,0.2047,1.387e-06,0.2093,0.6789,1.5163,2.149e-06
+Stage IV vs. Stages II-III (n=98),98,Unadjusted,0.7938,-0.3595,0.672,0.2128,0.002125,0.2027,0.2698,1.0743,0.00129
+Stage IV vs. Stages II-III (n=98),98,Adjusted: Moore 4-gene score (SPP1/MMP9/CHI3L1/MARCKS),0.7938,-0.3595,0.3761,0.1334,0.005863,0.1158,0.1462,0.6059,0.001605
+Stage IV vs. Stages II-III (n=98),98,Adjusted: Broad myeloid 8-gene score,0.7938,-0.3595,0.6874,0.1976,0.0007617,0.1968,0.2967,1.078,0.0007273
+Stage IV vs. Stages II-III (n=98),98,Adjusted: Moore 4-gene score + Corticosteroid treatment,0.7938,-0.3595,0.3593,0.1349,0.009094,0.1191,0.1227,0.5958,0.003299

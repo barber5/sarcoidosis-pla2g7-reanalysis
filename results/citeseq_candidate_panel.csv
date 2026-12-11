@@ -1,0 +1,29 @@
+gene,module,grads_s4_vs_rem_rank,grads_s4_vs_rem_g,grads_s4_vs_rem_bh_q,grads_s4_vs_s23_rank,grads_s4_vs_s23_g,grads_s4_vs_s23_bh_q,spatial_lung_bfs_dZ_lgo,spatial_lung_top10_dZ_lgo,spatial_tb_dZ_lgo,spatial_ipf_myeloid_dZ_lgo,spatial_ipf_fibfoci_dZ_lgo,gse262998_linear_cp10k_fc,gse296682_spp1_mac_det_pct,gse296682_alv_mac_det_pct,rationale_for_citeseq_deg
+PLA2G7,Primary_Hypothesis_LpPLA2,1,1.3541,0.025753,16,0.6934,0.516061,0.937,0.836,1.297,0.689,-0.046,14.73,47.5,4.5,Primary target (Lp-PLA2); GRADS #1 Stage IV vs remitting; enriched in SPP1hi recruited macrophages across 24/24 donors; darapladib tool compound
+CHIT1,Profibrotic_Myeloid_Enzyme,2,1.2947,0.025753,858,0.355,0.654788,1.688,1.477,1.152,0.866,-0.116,88.37,29.2,3.1,GRADS #2 Stage IV vs remitting; chitinase secreted by activated macrophages; clinical sarcoidosis biomarker
+SPP1,Moore_Profibrotic_Mac_Module,132,0.7785,0.145876,129,0.5288,0.605606,1.613,1.182,0.773,0.916,-0.159,153.07,93.0,1.6,Core profibrotic recruited macrophage marker (Moore et al. 2026 & Zhang et al. 2026); osteopontin
+MMP9,Moore_Profibrotic_Mac_Module,95,0.8219,0.13613,1227,0.3135,0.766875,1.7,1.411,1.348,0.564,-0.057,58.91,27.7,0.1,Core profibrotic recruited macrophage marker (Moore et al. 2026); matrix metalloproteinase-9
+CHI3L1,Moore_Profibrotic_Mac_Module,38,0.9483,0.089542,2372,0.2232,0.768065,,,,,,,,,Core profibrotic recruited macrophage marker (Moore et al. 2026); YKL-40
+MARCKS,Moore_Profibrotic_Mac_Module,239,0.6784,0.135223,2233,0.2343,0.747359,,,,,,,,,Core profibrotic recruited macrophage marker (Moore et al. 2026)
+CTSK,Granuloma_Core_Spatial_Axis,33,0.9648,0.061689,2980,0.187,0.719399,1.196,0.99,0.628,0.529,0.333,9.03,,,Strongest granuloma-core spatial gene (LGO BFS +1.196); multinucleated giant cell / epithelioid macrophage protease
+CYP27A1,Granuloma_Core_Spatial_Axis,5377,0.0802,0.65584,7451,-0.0417,0.829443,0.939,0.93,1.075,0.925,-0.085,5.5,,,Sterol 27-hydroxylase; lipid-laden granuloma macrophage program; strong GRADS + spatial concordance
+CYP27B1,Granuloma_Core_Spatial_Axis,,,,,,,0.158,0.111,0.162,0.082,-0.031,15.36,2.6,0.2,1-alpha-hydroxylase; vitamin D activation in epithelioid granuloma macrophages
+PSAP,Granuloma_Core_Spatial_Axis,4671,0.1281,0.900639,9048,-0.1272,0.796092,1.139,1.11,1.313,1.105,0.12,3.2,97.9,98.9,Prosaposin; lysosomal sphingolipid activator; highly expressed across sarcoidosis granuloma cores (GSE262998)
+GPNMB,Granuloma_Core_Spatial_Axis,1415,0.3947,0.207206,293,0.4584,0.605606,1.49,1.365,1.522,1.301,0.072,10.47,85.2,84.5,Transmembrane glycoprotein NMB; lipid-associated / scar-associated macrophage marker
+TREM2,Recruited_LAM_SAM_Axis,388,0.6046,0.077325,998,0.3378,0.668037,0.63,0.671,0.764,0.986,-0.013,5.19,,,Triggering receptor expressed on myeloid cells 2; lipid- and scar-associated macrophage marker
+CD9,Recruited_LAM_SAM_Axis,3813,0.1839,0.937957,1208,0.315,0.654788,,,,,,,,,Classic scar-associated macrophage (SAM) surface marker (check CITE-seq ADT + RNA)
+FABP5,Recruited_LAM_SAM_Axis,1107,0.4376,0.30827,1924,0.2557,0.668166,,,,,,,,,Fatty-acid binding protein 5; lipid-handling granuloma macrophage state
+CD68,Broad_Myeloid_Control,5468,0.0743,0.597972,8662,-0.1063,0.880152,,,,,,,,,Pan-macrophage marker (use to separate pan-myeloid abundance from SPP1hi/PLA2G7 activation)
+CD163,Broad_Myeloid_Control,4553,0.1355,0.852625,1220,0.3141,0.676467,,,,,,,,,Scavenger receptor / monocyte-derived macrophage surface marker (check CITE-seq ADT)
+MRC1,Homeostatic_AM_Control,1068,0.4429,0.169973,28,0.6509,0.516061,,,,,,,,,CD206; homeostatic alveolar macrophage contrast marker (check CITE-seq ADT)
+FABP4,Homeostatic_AM_Control,3618,0.1958,0.911552,6230,0.0199,0.995545,,,,,,,,,Canonical tissue-resident homeostatic alveolar macrophage marker (low in SPP1hi MLM)
+SLAMF7,Immune_Activation_Axis,155,0.7478,0.145876,4023,0.1309,0.937146,0.769,0.62,0.805,0.172,-0.025,25.46,17.0,1.6,Macrophage super-activation receptor; upregulated in Stage IV GRADS BAL
+CCL2,Monocyte_Recruitment_Axis,120,0.7918,0.061284,1306,0.3072,0.619236,,,,,,,,,CCR2 ligand driving peripheral monocyte recruitment into fibrotic lung
+TGFBR1,Fibrotic_Signaling_Axis,36,0.9513,0.059565,57,0.5953,0.525701,,,,,,,,,TGF-beta receptor 1; profibrotic remodeling pathway
+INHBA,Fibrotic_Signaling_Axis,2807,0.2585,0.974305,8412,-0.0935,0.978083,0.498,0.481,0.938,0.176,0.383,1.53,,,Activin A subunit; fibroblast activation mediator enriched in sarcoidosis myeloid niches
+LGALS3BP,Granuloma_Core_Spatial_Axis,10180,-0.2771,0.153194,11447,-0.3288,0.584441,0.31,0.384,0.882,0.155,0.063,1.39,,,Galectin-3 binding protein; enriched in granuloma myeloid cores
+NUPR1,Stress_Metabolic_Axis,5538,0.0697,0.814701,11362,-0.3166,0.668166,0.795,0.782,1.454,0.364,0.08,1.85,,,Nuclear protein 1; stress-response transcriptional regulator in granuloma macrophages
+HDAC9,Exploratory_Secondary,716,0.5079,0.159796,481,0.4168,0.584441,0.029,-0.023,-0.179,-0.005,0.111,0.55,,,Histone deacetylase 9; elevated in GRADS Stage IV BAL (note GSE262998 linear CP10K FC is 0.55x)
+STAT1,IFN_Th1_Axis_Control,419,0.5913,0.300368,5994,0.0328,0.965345,,,,,,,47.2,61.2,Canonical IFN-gamma/Th1 transcription factor (contrast against fibrotic SPP1hi/PLA2G7 axis)
+CXCL10,IFN_Th1_Axis_Control,290,0.6488,0.271532,6122,0.0247,0.963044,,,,,,,2.8,3.1,IFN-gamma-inducible chemokine (marks CXCL10hi inflammatory MLM substate vs SPP1hi MLM)
+GBP1,IFN_Th1_Axis_Control,770,0.4978,0.461099,6998,-0.0187,0.978301,0.478,0.442,0.831,0.154,-0.018,2.96,21.9,45.1,Guanylate binding protein 1; IFN-gamma signature control

@@ -1,0 +1,87 @@
+phase,geo_accession,sample_id,modality,disease,included_v2,qc_spots_or_cells,notes
+I+IV,GSE288607,GSM8770954_SAR001,10x Visium (Lung),Chronic Pulmonary Sarcoidosis,Yes,4988,in_tissue==1 & UMI>=300; 26 BFS cores; Christian et al. AJRCCM 2026
+I+IV,GSE288607,GSM8770955_SAR006,10x Visium (Lung),Chronic Pulmonary Sarcoidosis,Yes,4977,in_tissue==1 & UMI>=300; 48 BFS cores; Christian et al. AJRCCM 2026
+I+IV,GSE288607,GSM8770956_SAR009,10x Visium (Lung),Chronic Pulmonary Sarcoidosis,Yes,4442,in_tissue==1 & UMI>=300; 28 BFS cores; Christian et al. AJRCCM 2026
+I+IV,GSE288607,GSM8770957_SAR012,10x Visium (Lung),Chronic Pulmonary Sarcoidosis,Yes,3838,in_tissue==1 & UMI>=300; 9 BFS cores; Christian et al. AJRCCM 2026
+I+IV,GSE288607,GSM8770958_SAR014,10x Visium (Lung),Chronic Pulmonary Sarcoidosis,Yes,2034,in_tissue==1 & UMI>=300; 7 BFS cores; Christian et al. AJRCCM 2026
+I+IV,GSE288607,GSM8770959_SAR019,10x Visium (Lung),Chronic Pulmonary Sarcoidosis,Yes,2088,in_tissue==1 & UMI>=300; 11 BFS cores; Christian et al. AJRCCM 2026
+I+IV,GSE288607,GSM8770960_SAR020,10x Visium (Lung),Chronic Pulmonary Sarcoidosis,Yes,4987,in_tissue==1 & UMI>=300; 46 BFS cores; Christian et al. AJRCCM 2026
+I+IV,GSE288607,GSM8770961_SARH14,10x Visium (Lung),Chronic Pulmonary Sarcoidosis,Yes,3040,in_tissue==1 & UMI>=300; 30 BFS cores; Christian et al. AJRCCM 2026
+I+IV,GSE288607,GSM8770962_SARH21,10x Visium (Lung),Chronic Pulmonary Sarcoidosis,Yes,4100,in_tissue==1 & UMI>=300; 26 BFS cores; Christian et al. AJRCCM 2026
+IV,GSE262998,GSM8182904_XR3_A1,10x Visium (Lung),Pulmonary Sarcoidosis,Yes,640,"n=3 sarcoidosis (A1,B1,C1) vs n=1 healthy control (D1); UMI>=300"
+IV,GSE262998,GSM8182905_XR3_B1,10x Visium (Lung),Pulmonary Sarcoidosis,Yes,1849,"n=3 sarcoidosis (A1,B1,C1) vs n=1 healthy control (D1); UMI>=300"
+IV,GSE262998,GSM8182906_XR3_C1,10x Visium (Lung),Pulmonary Sarcoidosis,Yes,944,"n=3 sarcoidosis (A1,B1,C1) vs n=1 healthy control (D1); UMI>=300"
+IV,GSE262998,GSM8182907_XR3_D1,10x Visium (Lung),Healthy Control Lung,Yes,1528,"n=3 sarcoidosis (A1,B1,C1) vs n=1 healthy control (D1); UMI>=300"
+IV,GSE296400,raw_extracted_GSM8969656_SP16-002655_A3,10x Visium (Lung),Tuberculosis Granuloma,Yes,6601,Pyle et al. mBio 2025; UMI>=300
+IV,GSE296400,raw_extracted_GSM8969657_SP16-040417_B3,10x Visium (Lung),Tuberculosis Granuloma,Yes,8218,Pyle et al. mBio 2025; UMI>=300
+IV,GSE296400,raw_extracted_GSM8969658_SP19-000120_B1,10x Visium (Lung),Tuberculosis Granuloma,Yes,5147,Pyle et al. mBio 2025; UMI>=300
+IV,GSE296400,raw_extracted_GSM8969659_SR16-005712_A1,10x Visium (Lung),Tuberculosis Granuloma,Yes,6557,Pyle et al. mBio 2025; UMI>=300
+IV,GSE285246,GSM8699165_JKPF1_1,10x Visium (Lung),IPF,Yes,2852,TRUE Visium section (donor JKPF1; 9 sections across 3 donors; Watanabe et al. ERJ 2025); UMI>=300
+IV,GSE285246,GSM8699166_JKPF1_2,10x Visium (Lung),IPF,Yes,3638,TRUE Visium section (donor JKPF1; 9 sections across 3 donors; Watanabe et al. ERJ 2025); UMI>=300
+IV,GSE285246,GSM8699167_JKPF2_1,10x Visium (Lung),IPF,Yes,2157,TRUE Visium section (donor JKPF2; 9 sections across 3 donors; Watanabe et al. ERJ 2025); UMI>=300
+IV,GSE285246,GSM8699168_JKPF2_2,10x Visium (Lung),IPF,Yes,1975,TRUE Visium section (donor JKPF2; 9 sections across 3 donors; Watanabe et al. ERJ 2025); UMI>=300
+IV,GSE285246,GSM8699169_JKPF2_3,10x Visium (Lung),IPF,Yes,1448,TRUE Visium section (donor JKPF2; 9 sections across 3 donors; Watanabe et al. ERJ 2025); UMI>=300
+IV,GSE285246,GSM8699170_JKPF3_1,10x Visium (Lung),IPF,Yes,2408,TRUE Visium section (donor JKPF3; 9 sections across 3 donors; Watanabe et al. ERJ 2025); UMI>=300
+IV,GSE285246,GSM8699171_JKPF3_2,10x Visium (Lung),IPF,Yes,2383,TRUE Visium section (donor JKPF3; 9 sections across 3 donors; Watanabe et al. ERJ 2025); UMI>=300
+IV,GSE285246,GSM8699172_JKPF3_3,10x Visium (Lung),IPF,Yes,2459,TRUE Visium section (donor JKPF3; 9 sections across 3 donors; Watanabe et al. ERJ 2025); UMI>=300
+IV,GSE285246,GSM8699173_JKPF3_5,10x Visium (Lung),IPF,Yes,2130,TRUE Visium section (donor JKPF3; 9 sections across 3 donors; Watanabe et al. ERJ 2025); UMI>=300
+IV,GSE285246,GSM8699174_IPF_JKPF1,10x scRNA-seq (NOT Visium),IPF,Excluded from spatial,5571,Excluded from spatial matrix (paired scRNA-seq in PRJNA1202105; Watanabe et al. ERJ 2025)
+IV,GSE285246,GSM8699175_IPF_JKPF2,10x scRNA-seq (NOT Visium),IPF,Excluded from spatial,3034,Excluded from spatial matrix (paired scRNA-seq in PRJNA1202105; Watanabe et al. ERJ 2025)
+IV,GSE285246,GSM8699176_IPF_JKPF3,10x scRNA-seq (NOT Visium),IPF,Excluded from spatial,8163,Excluded from spatial matrix (paired scRNA-seq in PRJNA1202105; Watanabe et al. ERJ 2025)
+I,GSE314910,GSM9416128_Heart_CS_100,10x Visium CytAssist (Heart),Cardiac Sarcoidosis (Immunosuppression),Yes (Myeloid regions),3729,Patient CS_100; non-granulomatous myocardium per Foong et al. 2026 (clusters=algorithmic myeloid regions)
+I,GSE314910,GSM9416129_Heart_CS_101-1,10x Visium CytAssist (Heart),Cardiac Sarcoidosis (No_Immunosuppression),Yes (Myeloid regions),4072,Patient CS_101; non-granulomatous myocardium per Foong et al. 2026 (clusters=algorithmic myeloid regions)
+I,GSE314910,GSM9416130_Heart_CS_101-2,10x Visium CytAssist (Heart),Cardiac Sarcoidosis (No_Immunosuppression),Yes (Myeloid regions),4301,Patient CS_101; non-granulomatous myocardium per Foong et al. 2026 (clusters=algorithmic myeloid regions)
+I,GSE314910,GSM9416131_Heart_CS_102-1,10x Visium CytAssist (Heart),Cardiac Sarcoidosis (No_Immunosuppression),Yes (Myeloid regions),3991,Patient CS_102; non-granulomatous myocardium per Foong et al. 2026 (clusters=algorithmic myeloid regions)
+I,GSE314910,GSM9416132_Heart_CS_102-2,10x Visium CytAssist (Heart),Cardiac Sarcoidosis (No_Immunosuppression),Yes (Myeloid regions),1788,Patient CS_102; non-granulomatous myocardium per Foong et al. 2026 (clusters=algorithmic myeloid regions)
+I,GSE314910,GSM9416133_Heart_CS_103,10x Visium CytAssist (Heart),Cardiac Sarcoidosis (No_Immunosuppression),Yes (Myeloid regions),4973,Patient CS_103; non-granulomatous myocardium per Foong et al. 2026 (clusters=algorithmic myeloid regions)
+I,GSE314910,GSM9416134_Heart_CS_104,10x Visium CytAssist (Heart),Cardiac Sarcoidosis (No_Immunosuppression),Yes (Myeloid regions),3641,Patient CS_104; non-granulomatous myocardium per Foong et al. 2026 (clusters=algorithmic myeloid regions)
+I,GSE314910,GSM9416135_Heart_CS_106,10x Visium CytAssist (Heart),Cardiac Sarcoidosis (Immunosuppression),Yes (Myeloid regions),905,Patient CS_106; non-granulomatous myocardium per Foong et al. 2026 (clusters=algorithmic myeloid regions)
+I,GSE314910,GSM9416136_Heart_CS_107,10x Visium CytAssist (Heart),Cardiac Sarcoidosis (Immunosuppression),Yes (Myeloid regions),4569,Patient CS_107; non-granulomatous myocardium per Foong et al. 2026 (clusters=algorithmic myeloid regions)
+I,GSE314910,GSM9416137_Heart_CS_108-1,10x Visium CytAssist (Heart),Cardiac Sarcoidosis (Immunosuppression),Yes (Myeloid regions),4974,Patient CS_108; non-granulomatous myocardium per Foong et al. 2026 (clusters=algorithmic myeloid regions)
+I,GSE314910,GSM9416138_Heart_CS_108-2,10x Visium CytAssist (Heart),Cardiac Sarcoidosis (Immunosuppression),Yes (Myeloid regions),4704,Patient CS_108; non-granulomatous myocardium per Foong et al. 2026 (clusters=algorithmic myeloid regions)
+I,GSE314910,GSM9416139_Heart_CS_109,10x Visium CytAssist (Heart),Cardiac Sarcoidosis (No_Immunosuppression),Yes (Myeloid regions),856,Patient CS_109; non-granulomatous myocardium per Foong et al. 2026 (clusters=algorithmic myeloid regions)
+I,GSE192460,Skin_P01V00_1,10x Visium (Skin),Cutaneous Sarcoidosis,Yes,550,Patient P01; Krausgruber et al. Immunity 2023
+I,GSE192460,Skin_P01V02_1,10x Visium (Skin),Cutaneous Sarcoidosis,Yes,578,Patient P01; Krausgruber et al. Immunity 2023
+I,GSE192460,Skin_P02V02_1,10x Visium (Skin),Cutaneous Sarcoidosis,Yes,771,Patient P02; Krausgruber et al. Immunity 2023
+I,GSE192460,Skin_P02V06_1,10x Visium (Skin),Cutaneous Sarcoidosis,Yes,713,Patient P02; Krausgruber et al. Immunity 2023
+I,GSE192460,Skin_P03V02_1,10x Visium (Skin),Cutaneous Sarcoidosis,Yes,994,Patient P03; Krausgruber et al. Immunity 2023
+I,GSE192460,Skin_P03V06_1,10x Visium (Skin),Cutaneous Sarcoidosis,Yes,598,Patient P03; Krausgruber et al. Immunity 2023
+I,GSE192460,Skin_P04V02_1,10x Visium (Skin),Cutaneous Sarcoidosis,Yes,191,Patient P04; Krausgruber et al. Immunity 2023
+I,GSE192460,Skin_P04V06_1,10x Visium (Skin),Cutaneous Sarcoidosis,Yes,627,Patient P04; Krausgruber et al. Immunity 2023
+I,GSE192460,Skin_P04V06_2,10x Visium (Skin),Cutaneous Sarcoidosis,Yes,441,Patient P04; Krausgruber et al. Immunity 2023
+I,GSE192460,Skin_P05V02_1,10x Visium (Skin),Cutaneous Sarcoidosis,Yes,1023,Patient P05; Krausgruber et al. Immunity 2023
+I,GSE192460,Skin_P06V06_1,10x Visium (Skin),Cutaneous Sarcoidosis,Yes,240,Patient P06; Krausgruber et al. Immunity 2023
+I,GSE192460,Skin_P07V06_1,10x Visium (Skin),Cutaneous Sarcoidosis,Yes,951,Patient P07; Krausgruber et al. Immunity 2023
+I,GSE192460,Skin_P08V02_1,10x Visium (Skin),Cutaneous Sarcoidosis,Yes,763,Patient P08; Krausgruber et al. Immunity 2023
+I,GSE192460,Skin_P08V06_1,10x Visium (Skin),Cutaneous Sarcoidosis,Yes,1062,Patient P08; Krausgruber et al. Immunity 2023
+I,GSE192460,Skin_P10V02_1,10x Visium (Skin),Cutaneous Sarcoidosis,Yes,1044,Patient P10; Krausgruber et al. Immunity 2023
+I,GSE192460,Skin_P10V02_2,10x Visium (Skin),Cutaneous Sarcoidosis,Yes,437,Patient P10; Krausgruber et al. Immunity 2023
+I,GSE192460,Skin_P11V02_1,10x Visium (Skin),Cutaneous Sarcoidosis,Yes,687,Patient P11; Krausgruber et al. Immunity 2023
+I,GSE192460,Skin_P12V02_2,10x Visium (Skin),Cutaneous Sarcoidosis,Yes,504,Patient P12; Krausgruber et al. Immunity 2023
+I,GSE192460,Skin_P13V02_1,10x Visium (Skin),Cutaneous Sarcoidosis,Yes,691,Patient P13; Krausgruber et al. Immunity 2023
+I,GSE192460,Skin_P13V02_2,10x Visium (Skin),Cutaneous Sarcoidosis,Yes,628,Patient P13; Krausgruber et al. Immunity 2023
+IV,GSE296682,B1_RZ725,10x scRNA-seq (BAL),HP,Yes (Published n=24 male cohort),3544,"sex=male, age=76; Zhang et al. PLOS ONE 2026"
+IV,GSE296682,B8_RZ725,10x scRNA-seq (BAL),HP,Yes (Published n=24 male cohort),2820,"sex=male, age=50; Zhang et al. PLOS ONE 2026"
+IV,GSE296682,RZ734_15B,10x scRNA-seq (BAL),HP,Yes (Published n=24 male cohort),3895,"sex=male, age=57; Zhang et al. PLOS ONE 2026"
+IV,GSE296682,RZ734_5B,10x scRNA-seq (BAL),HP,Excluded (107-cell female; Zhang et al. n=24),107,"sex=female, age=73; Zhang et al. PLOS ONE 2026"
+IV,GSE296682,B3_RZ725,10x scRNA-seq (BAL),IPF,Yes (Published n=24 male cohort),2801,"sex=male, age=66; Zhang et al. PLOS ONE 2026"
+IV,GSE296682,B9_RZ725,10x scRNA-seq (BAL),IPF,Yes (Published n=24 male cohort),4700,"sex=male, age=75; Zhang et al. PLOS ONE 2026"
+IV,GSE296682,BAL_scRNA_Sample18,10x scRNA-seq (BAL),IPF,Yes (Published n=24 male cohort),7616,"sex=male, age=77; Zhang et al. PLOS ONE 2026"
+IV,GSE296682,BAL_scRNA_Sample3,10x scRNA-seq (BAL),IPF,Yes (Published n=24 male cohort),7691,"sex=male, age=54; Zhang et al. PLOS ONE 2026"
+IV,GSE296682,RZ734_13B,10x scRNA-seq (BAL),IPF,Yes (Published n=24 male cohort),3648,"sex=male, age=81; Zhang et al. PLOS ONE 2026"
+IV,GSE296682,RZ734_14B,10x scRNA-seq (BAL),IPF,Yes (Published n=24 male cohort),4256,"sex=male, age=63; Zhang et al. PLOS ONE 2026"
+IV,GSE296682,RZ734_16B,10x scRNA-seq (BAL),IPF,Yes (Published n=24 male cohort),3897,"sex=male, age=70; Zhang et al. PLOS ONE 2026"
+IV,GSE296682,RZ734_7B,10x scRNA-seq (BAL),IPF,Yes (Published n=24 male cohort),4083,"sex=male, age=78; Zhang et al. PLOS ONE 2026"
+IV,GSE296682,RZ734_8B,10x scRNA-seq (BAL),IPF,Yes (Published n=24 male cohort),2761,"sex=male, age=71; Zhang et al. PLOS ONE 2026"
+IV,GSE296682,RZ734_9B,10x scRNA-seq (BAL),IPF,Yes (Published n=24 male cohort),941,"sex=male, age=70; Zhang et al. PLOS ONE 2026"
+IV,GSE296682,BAL_scRNA_Sample15,10x scRNA-seq (BAL),NSIP,Yes (Published n=24 male cohort),7966,"sex=male, age=74; Zhang et al. PLOS ONE 2026"
+IV,GSE296682,RZ734_12B,10x scRNA-seq (BAL),PPFE,Yes (Published n=24 male cohort),1861,"sex=male, age=70; Zhang et al. PLOS ONE 2026"
+IV,GSE296682,B5_RZ725,10x scRNA-seq (BAL),SR-ILD,Yes (Published n=24 male cohort),2259,"sex=male, age=42; Zhang et al. PLOS ONE 2026"
+IV,GSE296682,RZ734_11B,10x scRNA-seq (BAL),SR-ILD,Yes (Published n=24 male cohort),1700,"sex=male, age=62; Zhang et al. PLOS ONE 2026"
+IV,GSE296682,RZ734_1B,10x scRNA-seq (BAL),SR-ILD,Yes (Published n=24 male cohort),2336,"sex=male, age=52; Zhang et al. PLOS ONE 2026"
+IV,GSE296682,B12_RZ725,10x scRNA-seq (BAL),Sarcoidosis,Yes (Published n=24 male cohort),4257,"sex=male, age=39; Zhang et al. PLOS ONE 2026"
+IV,GSE296682,B7_RZ725,10x scRNA-seq (BAL),Sarcoidosis,Yes (Published n=24 male cohort),3333,"sex=male, age=33; Zhang et al. PLOS ONE 2026"
+IV,GSE296682,BAL_scRNA_Sample10,10x scRNA-seq (BAL),Sarcoidosis,Yes (Published n=24 male cohort),7895,"sex=male, age=45; Zhang et al. PLOS ONE 2026"
+IV,GSE296682,RZ734_10B,10x scRNA-seq (BAL),Sarcoidosis,Yes (Published n=24 male cohort),3325,"sex=male, age=59; Zhang et al. PLOS ONE 2026"
+IV,GSE296682,B2_RZ725,10x scRNA-seq (BAL),Silicosis,Yes (Published n=24 male cohort),1495,"sex=male, age=23; Zhang et al. PLOS ONE 2026"
+IV,GSE296682,B6_RZ725,10x scRNA-seq (BAL),Silicosis,Yes (Published n=24 male cohort),3084,"sex=male, age=24; Zhang et al. PLOS ONE 2026"

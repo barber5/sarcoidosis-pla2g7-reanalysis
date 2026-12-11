@@ -1,0 +1,3983 @@
+{
+  "replay_scope": {
+    "reproduced_in_this_script": [
+      "4-cohort whole-transcriptome 10x Visium matrix (87,428 QC spots, 26 sections, UMI>=300, leave-gene-out scoring)",
+      "Phase I BFS granuloma segmentation (Ring 0 vs Ring>=4) directly on GSE288607 (9 lungs, 34,494 spots, 231 cores)",
+      "GSE262998 exact per-donor linear CP10K ratios for all 25 panel genes",
+      "GSE296682 published 24-male cohort (92,164 cells) + 25-donor sensitivity (92,271 cells) + 24/24 within-donor PLA2G7 enrichment + exact BH-FDR",
+      "GRADS BAL (GSE109516) with explicit sample_qc.tsv QC filter (190/198 BAL, 179 paired PBMC+BAL, 6 clinical comparators, 63-run LOO, Moore 4-gene covariate check)",
+      "Authentic PDB 5I9I (2.70 A, darapladib 5HV) chain A atomic contacts"
+    ],
+    "reproduced_in_companion_scripts": [
+      "Phase I Cardiac (GSE314910) & Skin (GSE192460) spatial analysis (Monograph v3 Section 2)",
+      "Phase II 13-cohort blood/BAL meta-analysis & GSE174659 (Monograph v3 Section 3)",
+      "Phase III GWAS / AlphaGenome AVI / ClinVar / gnomAD v4 LOEUF (Monograph v3 Section 4)"
+    ],
+    "published_constants_not_rederived": [
+      "STABILITY & SOLID-TIMI 52 Phase III CAD safety tables (transcribed from published Table 3 & ClinicalTrials.gov)"
+    ]
+  },
+  "spatial_4cohort_v2": {
+    "Sarcoidosis_Lung_GSE288607": {
+      "n_sections": 9,
+      "total_qc_spots": 34494,
+      "genes": {
+        "PLA2G7": {
+          "mean_dZ": 0.836,
+          "mean_dZ_lgo": 0.836,
+          "min_dZ": 0.2,
+          "max_dZ": 1.966,
+          "n_pos": 9,
+          "mean_all_l1p": 0.2061,
+          "mean_all_cp10k": 0.4952,
+          "mean_det_pct": 16.6
+        },
+        "SPP1": {
+          "mean_dZ": 1.721,
+          "mean_dZ_lgo": 1.182,
+          "min_dZ": 1.336,
+          "max_dZ": 2.167,
+          "n_pos": 9,
+          "mean_all_l1p": 0.4086,
+          "mean_all_cp10k": 1.9162,
+          "mean_det_pct": 22.2
+        },
+        "GPNMB": {
+          "mean_dZ": 1.741,
+          "mean_dZ_lgo": 1.365,
+          "min_dZ": 1.011,
+          "max_dZ": 2.283,
+          "n_pos": 9,
+          "mean_all_l1p": 0.854,
+          "mean_all_cp10k": 3.1581,
+          "mean_det_pct": 47.5
+        },
+        "PSAP": {
+          "mean_dZ": 1.382,
+          "mean_dZ_lgo": 1.11,
+          "min_dZ": 0.957,
+          "max_dZ": 1.979,
+          "n_pos": 9,
+          "mean_all_l1p": 1.9254,
+          "mean_all_cp10k": 10.1964,
+          "mean_det_pct": 80.8
+        },
+        "CTSS": {
+          "mean_dZ": 1.7,
+          "mean_dZ_lgo": 1.36,
+          "min_dZ": 1.257,
+          "max_dZ": 2.209,
+          "n_pos": 9,
+          "mean_all_l1p": 1.2176,
+          "mean_all_cp10k": 5.108,
+          "mean_det_pct": 60.8
+        },
+        "TREM2": {
+          "mean_dZ": 1.297,
+          "mean_dZ_lgo": 0.671,
+          "min_dZ": 1.01,
+          "max_dZ": 1.742,
+          "n_pos": 9,
+          "mean_all_l1p": 0.1676,
+          "mean_all_cp10k": 0.4173,
+          "mean_det_pct": 13.7
+        },
+        "CHIT1": {
+          "mean_dZ": 1.477,
+          "mean_dZ_lgo": 1.477,
+          "min_dZ": 0.279,
+          "max_dZ": 2.267,
+          "n_pos": 9,
+          "mean_all_l1p": 0.5936,
+          "mean_all_cp10k": 2.8349,
+          "mean_det_pct": 30.4
+        },
+        "CTSK": {
+          "mean_dZ": 0.99,
+          "mean_dZ_lgo": 0.99,
+          "min_dZ": 0.25,
+          "max_dZ": 1.826,
+          "n_pos": 9,
+          "mean_all_l1p": 0.66,
+          "mean_all_cp10k": 2.1866,
+          "mean_det_pct": 39.7
+        },
+        "MMP9": {
+          "mean_dZ": 1.411,
+          "mean_dZ_lgo": 1.411,
+          "min_dZ": 0.561,
+          "max_dZ": 2.194,
+          "n_pos": 9,
+          "mean_all_l1p": 0.4447,
+          "mean_all_cp10k": 1.5937,
+          "mean_det_pct": 25.6
+        },
+        "MMP12": {
+          "mean_dZ": 0.81,
+          "mean_dZ_lgo": 0.81,
+          "min_dZ": 0.153,
+          "max_dZ": 1.39,
+          "n_pos": 9,
+          "mean_all_l1p": 0.1152,
+          "mean_all_cp10k": 0.2941,
+          "mean_det_pct": 9.1
+        },
+        "CD40": {
+          "mean_dZ": 0.467,
+          "mean_dZ_lgo": 0.467,
+          "min_dZ": 0.083,
+          "max_dZ": 1.023,
+          "n_pos": 9,
+          "mean_all_l1p": 0.2785,
+          "mean_all_cp10k": 0.6712,
+          "mean_det_pct": 22.4
+        },
+        "SLAMF7": {
+          "mean_dZ": 0.62,
+          "mean_dZ_lgo": 0.62,
+          "min_dZ": 0.179,
+          "max_dZ": 1.356,
+          "n_pos": 9,
+          "mean_all_l1p": 0.1573,
+          "mean_all_cp10k": 0.3502,
+          "mean_det_pct": 13.8
+        },
+        "CSF2RA": {
+          "mean_dZ": 0.622,
+          "mean_dZ_lgo": 0.622,
+          "min_dZ": 0.313,
+          "max_dZ": 1.241,
+          "n_pos": 9,
+          "mean_all_l1p": 0.4014,
+          "mean_all_cp10k": 1.0397,
+          "mean_det_pct": 29.6
+        },
+        "CYP27B1": {
+          "mean_dZ": 0.111,
+          "mean_dZ_lgo": 0.111,
+          "min_dZ": -0.079,
+          "max_dZ": 0.263,
+          "n_pos": 8,
+          "mean_all_l1p": 0.0156,
+          "mean_all_cp10k": 0.0362,
+          "mean_det_pct": 1.5
+        },
+        "IDO1": {
+          "mean_dZ": 0.227,
+          "mean_dZ_lgo": 0.227,
+          "min_dZ": -0.121,
+          "max_dZ": 0.489,
+          "n_pos": 8,
+          "mean_all_l1p": 0.3671,
+          "mean_all_cp10k": 0.983,
+          "mean_det_pct": 26.4
+        },
+        "GBP1": {
+          "mean_dZ": 0.442,
+          "mean_dZ_lgo": 0.442,
+          "min_dZ": 0.186,
+          "max_dZ": 0.834,
+          "n_pos": 9,
+          "mean_all_l1p": 0.5428,
+          "mean_all_cp10k": 1.4886,
+          "mean_det_pct": 37.1
+        },
+        "CCL18": {
+          "mean_dZ": 0.595,
+          "mean_dZ_lgo": 0.595,
+          "min_dZ": 0.129,
+          "max_dZ": 1.579,
+          "n_pos": 9,
+          "mean_all_l1p": 0.3057,
+          "mean_all_cp10k": 0.8977,
+          "mean_det_pct": 21.1
+        },
+        "COL1A1": {
+          "mean_dZ": 0.459,
+          "mean_dZ_lgo": 0.459,
+          "min_dZ": -0.219,
+          "max_dZ": 0.991,
+          "n_pos": 8,
+          "mean_all_l1p": 2.4811,
+          "mean_all_cp10k": 36.8826,
+          "mean_det_pct": 79.8
+        },
+        "NUPR1": {
+          "mean_dZ": 0.782,
+          "mean_dZ_lgo": 0.782,
+          "min_dZ": 0.154,
+          "max_dZ": 1.283,
+          "n_pos": 9,
+          "mean_all_l1p": 1.0197,
+          "mean_all_cp10k": 3.4391,
+          "mean_det_pct": 58.2
+        },
+        "CYP27A1": {
+          "mean_dZ": 0.93,
+          "mean_dZ_lgo": 0.93,
+          "min_dZ": 0.169,
+          "max_dZ": 1.784,
+          "n_pos": 9,
+          "mean_all_l1p": 0.3903,
+          "mean_all_cp10k": 1.0569,
+          "mean_det_pct": 28.0
+        },
+        "PLD3": {
+          "mean_dZ": 0.878,
+          "mean_dZ_lgo": 0.878,
+          "min_dZ": 0.261,
+          "max_dZ": 1.443,
+          "n_pos": 9,
+          "mean_all_l1p": 1.0088,
+          "mean_all_cp10k": 3.4033,
+          "mean_det_pct": 56.9
+        },
+        "LGALS3BP": {
+          "mean_dZ": 0.384,
+          "mean_dZ_lgo": 0.384,
+          "min_dZ": 0.217,
+          "max_dZ": 0.53,
+          "n_pos": 9,
+          "mean_all_l1p": 1.3162,
+          "mean_all_cp10k": 4.8496,
+          "mean_det_pct": 68.3
+        },
+        "INHBA": {
+          "mean_dZ": 0.481,
+          "mean_dZ_lgo": 0.481,
+          "min_dZ": -0.106,
+          "max_dZ": 1.362,
+          "n_pos": 7,
+          "mean_all_l1p": 0.4885,
+          "mean_all_cp10k": 1.5651,
+          "mean_det_pct": 30.9
+        },
+        "HDAC9": {
+          "mean_dZ": -0.023,
+          "mean_dZ_lgo": -0.023,
+          "min_dZ": -0.133,
+          "max_dZ": 0.131,
+          "n_pos": 3,
+          "mean_all_l1p": 0.0924,
+          "mean_all_cp10k": 0.2198,
+          "mean_det_pct": 8.0
+        },
+        "PRKN": {
+          "mean_dZ": -0.041,
+          "mean_dZ_lgo": -0.041,
+          "min_dZ": -0.175,
+          "max_dZ": 0.069,
+          "n_pos": 3,
+          "mean_all_l1p": 0.0712,
+          "mean_all_cp10k": 0.182,
+          "mean_det_pct": 5.9
+        }
+      }
+    },
+    "Sarcoidosis_Lung_GSE288607_Phase1_BFS": {
+      "n_sections": 9,
+      "total_bfs_cores": 231,
+      "genes": {
+        "PLA2G7": {
+          "mean_bfs_dZ": 0.937,
+          "mean_bfs_dZ_lgo": 0.937,
+          "n_pos": 9,
+          "wilcoxon_p": 0.0039
+        },
+        "SPP1": {
+          "mean_bfs_dZ": 1.613,
+          "mean_bfs_dZ_lgo": 1.613,
+          "n_pos": 9,
+          "wilcoxon_p": 0.0039
+        },
+        "GPNMB": {
+          "mean_bfs_dZ": 1.582,
+          "mean_bfs_dZ_lgo": 1.49,
+          "n_pos": 9,
+          "wilcoxon_p": 0.0039
+        },
+        "PSAP": {
+          "mean_bfs_dZ": 1.139,
+          "mean_bfs_dZ_lgo": 1.139,
+          "n_pos": 9,
+          "wilcoxon_p": 0.0039
+        },
+        "CTSS": {
+          "mean_bfs_dZ": 1.543,
+          "mean_bfs_dZ_lgo": 1.543,
+          "n_pos": 9,
+          "wilcoxon_p": 0.0039
+        },
+        "TREM2": {
+          "mean_bfs_dZ": 0.862,
+          "mean_bfs_dZ_lgo": 0.63,
+          "n_pos": 9,
+          "wilcoxon_p": 0.0039
+        },
+        "CHIT1": {
+          "mean_bfs_dZ": 1.985,
+          "mean_bfs_dZ_lgo": 1.688,
+          "n_pos": 9,
+          "wilcoxon_p": 0.0039
+        },
+        "CTSK": {
+          "mean_bfs_dZ": 1.36,
+          "mean_bfs_dZ_lgo": 1.196,
+          "n_pos": 9,
+          "wilcoxon_p": 0.0039
+        },
+        "MMP9": {
+          "mean_bfs_dZ": 1.7,
+          "mean_bfs_dZ_lgo": 1.7,
+          "n_pos": 9,
+          "wilcoxon_p": 0.0039
+        },
+        "MMP12": {
+          "mean_bfs_dZ": 1.251,
+          "mean_bfs_dZ_lgo": 0.969,
+          "n_pos": 9,
+          "wilcoxon_p": 0.0039
+        },
+        "CD40": {
+          "mean_bfs_dZ": 0.6,
+          "mean_bfs_dZ_lgo": 0.6,
+          "n_pos": 9,
+          "wilcoxon_p": 0.0039
+        },
+        "SLAMF7": {
+          "mean_bfs_dZ": 0.769,
+          "mean_bfs_dZ_lgo": 0.769,
+          "n_pos": 9,
+          "wilcoxon_p": 0.0039
+        },
+        "CSF2RA": {
+          "mean_bfs_dZ": 0.692,
+          "mean_bfs_dZ_lgo": 0.692,
+          "n_pos": 9,
+          "wilcoxon_p": 0.0039
+        },
+        "CYP27B1": {
+          "mean_bfs_dZ": 0.158,
+          "mean_bfs_dZ_lgo": 0.158,
+          "n_pos": 8,
+          "wilcoxon_p": 0.0117
+        },
+        "IDO1": {
+          "mean_bfs_dZ": 0.26,
+          "mean_bfs_dZ_lgo": 0.26,
+          "n_pos": 7,
+          "wilcoxon_p": 0.0195
+        },
+        "GBP1": {
+          "mean_bfs_dZ": 0.478,
+          "mean_bfs_dZ_lgo": 0.478,
+          "n_pos": 9,
+          "wilcoxon_p": 0.0039
+        },
+        "CCL18": {
+          "mean_bfs_dZ": 0.482,
+          "mean_bfs_dZ_lgo": 0.482,
+          "n_pos": 9,
+          "wilcoxon_p": 0.0039
+        },
+        "COL1A1": {
+          "mean_bfs_dZ": 0.636,
+          "mean_bfs_dZ_lgo": 0.636,
+          "n_pos": 8,
+          "wilcoxon_p": 0.0273
+        },
+        "NUPR1": {
+          "mean_bfs_dZ": 0.795,
+          "mean_bfs_dZ_lgo": 0.795,
+          "n_pos": 9,
+          "wilcoxon_p": 0.0039
+        },
+        "CYP27A1": {
+          "mean_bfs_dZ": 0.939,
+          "mean_bfs_dZ_lgo": 0.939,
+          "n_pos": 9,
+          "wilcoxon_p": 0.0039
+        },
+        "PLD3": {
+          "mean_bfs_dZ": 0.9,
+          "mean_bfs_dZ_lgo": 0.9,
+          "n_pos": 9,
+          "wilcoxon_p": 0.0039
+        },
+        "LGALS3BP": {
+          "mean_bfs_dZ": 0.31,
+          "mean_bfs_dZ_lgo": 0.31,
+          "n_pos": 9,
+          "wilcoxon_p": 0.0039
+        },
+        "INHBA": {
+          "mean_bfs_dZ": 0.498,
+          "mean_bfs_dZ_lgo": 0.498,
+          "n_pos": 7,
+          "wilcoxon_p": 0.0273
+        },
+        "HDAC9": {
+          "mean_bfs_dZ": 0.029,
+          "mean_bfs_dZ_lgo": 0.029,
+          "n_pos": 5,
+          "wilcoxon_p": 0.4961
+        },
+        "PRKN": {
+          "mean_bfs_dZ": -0.041,
+          "mean_bfs_dZ_lgo": -0.041,
+          "n_pos": 2,
+          "wilcoxon_p": 0.0977
+        }
+      }
+    },
+    "Sarcoidosis_2026_GSE262998_Sarc3": {
+      "n_sections": 3,
+      "total_qc_spots": 3433,
+      "genes": {
+        "PLA2G7": {
+          "mean_dZ": 1.283,
+          "mean_dZ_lgo": 1.283,
+          "min_dZ": 0.86,
+          "max_dZ": 1.841,
+          "n_pos": 3,
+          "mean_all_l1p": 0.389,
+          "mean_all_cp10k": 0.8464,
+          "mean_det_pct": 38.3
+        },
+        "SPP1": {
+          "mean_dZ": 1.26,
+          "mean_dZ_lgo": 0.808,
+          "min_dZ": 0.641,
+          "max_dZ": 2.044,
+          "n_pos": 3,
+          "mean_all_l1p": 1.1257,
+          "mean_all_cp10k": 5.5196,
+          "mean_det_pct": 63.2
+        },
+        "GPNMB": {
+          "mean_dZ": 1.78,
+          "mean_dZ_lgo": 1.513,
+          "min_dZ": 1.636,
+          "max_dZ": 1.951,
+          "n_pos": 3,
+          "mean_all_l1p": 1.2958,
+          "mean_all_cp10k": 4.6594,
+          "mean_det_pct": 72.1
+        },
+        "PSAP": {
+          "mean_dZ": 1.559,
+          "mean_dZ_lgo": 1.422,
+          "min_dZ": 1.248,
+          "max_dZ": 1.82,
+          "n_pos": 3,
+          "mean_all_l1p": 3.3289,
+          "mean_all_cp10k": 34.3354,
+          "mean_det_pct": 96.3
+        },
+        "CTSS": {
+          "mean_dZ": 1.586,
+          "mean_dZ_lgo": 1.362,
+          "min_dZ": 1.312,
+          "max_dZ": 1.737,
+          "n_pos": 3,
+          "mean_all_l1p": 1.7625,
+          "mean_all_cp10k": 7.6293,
+          "mean_det_pct": 82.3
+        },
+        "TREM2": {
+          "mean_dZ": 1.439,
+          "mean_dZ_lgo": 0.904,
+          "min_dZ": 1.393,
+          "max_dZ": 1.53,
+          "n_pos": 3,
+          "mean_all_l1p": 0.4426,
+          "mean_all_cp10k": 0.9978,
+          "mean_det_pct": 42.3
+        },
+        "CHIT1": {
+          "mean_dZ": 1.501,
+          "mean_dZ_lgo": 1.501,
+          "min_dZ": 1.129,
+          "max_dZ": 1.757,
+          "n_pos": 3,
+          "mean_all_l1p": 1.3053,
+          "mean_all_cp10k": 5.4743,
+          "mean_det_pct": 72.0
+        },
+        "CTSK": {
+          "mean_dZ": 1.259,
+          "mean_dZ_lgo": 1.259,
+          "min_dZ": 0.853,
+          "max_dZ": 1.633,
+          "n_pos": 3,
+          "mean_all_l1p": 0.9857,
+          "mean_all_cp10k": 3.0966,
+          "mean_det_pct": 63.0
+        },
+        "MMP9": {
+          "mean_dZ": 1.325,
+          "mean_dZ_lgo": 1.325,
+          "min_dZ": 1.013,
+          "max_dZ": 1.896,
+          "n_pos": 3,
+          "mean_all_l1p": 1.5284,
+          "mean_all_cp10k": 7.0732,
+          "mean_det_pct": 74.8
+        },
+        "MMP12": {
+          "mean_dZ": 1.028,
+          "mean_dZ_lgo": 1.028,
+          "min_dZ": 0.596,
+          "max_dZ": 1.556,
+          "n_pos": 3,
+          "mean_all_l1p": 0.3272,
+          "mean_all_cp10k": 0.7761,
+          "mean_det_pct": 31.2
+        },
+        "CD40": {
+          "mean_dZ": 0.638,
+          "mean_dZ_lgo": 0.638,
+          "min_dZ": 0.386,
+          "max_dZ": 0.811,
+          "n_pos": 3,
+          "mean_all_l1p": 0.7732,
+          "mean_all_cp10k": 1.9226,
+          "mean_det_pct": 61.7
+        },
+        "SLAMF7": {
+          "mean_dZ": 1.034,
+          "mean_dZ_lgo": 1.034,
+          "min_dZ": 0.762,
+          "max_dZ": 1.459,
+          "n_pos": 3,
+          "mean_all_l1p": 0.4752,
+          "mean_all_cp10k": 1.1203,
+          "mean_det_pct": 43.0
+        },
+        "CSF2RA": {
+          "mean_dZ": 0.689,
+          "mean_dZ_lgo": 0.689,
+          "min_dZ": 0.343,
+          "max_dZ": 1.105,
+          "n_pos": 3,
+          "mean_all_l1p": 0.294,
+          "mean_all_cp10k": 0.6104,
+          "mean_det_pct": 32.6
+        },
+        "CYP27B1": {
+          "mean_dZ": 0.726,
+          "mean_dZ_lgo": 0.726,
+          "min_dZ": 0.383,
+          "max_dZ": 1.151,
+          "n_pos": 3,
+          "mean_all_l1p": 0.2053,
+          "mean_all_cp10k": 0.4772,
+          "mean_det_pct": 22.2
+        },
+        "IDO1": {
+          "mean_dZ": 0.074,
+          "mean_dZ_lgo": 0.074,
+          "min_dZ": -0.155,
+          "max_dZ": 0.366,
+          "n_pos": 2,
+          "mean_all_l1p": 0.5273,
+          "mean_all_cp10k": 1.2652,
+          "mean_det_pct": 46.5
+        },
+        "GBP1": {
+          "mean_dZ": 0.509,
+          "mean_dZ_lgo": 0.509,
+          "min_dZ": 0.269,
+          "max_dZ": 0.825,
+          "n_pos": 3,
+          "mean_all_l1p": 0.8083,
+          "mean_all_cp10k": 2.0436,
+          "mean_det_pct": 61.8
+        },
+        "CCL18": {
+          "mean_dZ": 0.791,
+          "mean_dZ_lgo": 0.791,
+          "min_dZ": 0.565,
+          "max_dZ": 1.244,
+          "n_pos": 3,
+          "mean_all_l1p": 1.1552,
+          "mean_all_cp10k": 4.7466,
+          "mean_det_pct": 61.5
+        },
+        "COL1A1": {
+          "mean_dZ": 0.454,
+          "mean_dZ_lgo": 0.454,
+          "min_dZ": -0.04,
+          "max_dZ": 1.015,
+          "n_pos": 2,
+          "mean_all_l1p": 2.1781,
+          "mean_all_cp10k": 17.5282,
+          "mean_det_pct": 81.3
+        },
+        "NUPR1": {
+          "mean_dZ": 1.187,
+          "mean_dZ_lgo": 1.187,
+          "min_dZ": 1.158,
+          "max_dZ": 1.225,
+          "n_pos": 3,
+          "mean_all_l1p": 1.868,
+          "mean_all_cp10k": 8.1624,
+          "mean_det_pct": 85.1
+        },
+        "CYP27A1": {
+          "mean_dZ": 1.171,
+          "mean_dZ_lgo": 1.171,
+          "min_dZ": 0.995,
+          "max_dZ": 1.38,
+          "n_pos": 3,
+          "mean_all_l1p": 0.9315,
+          "mean_all_cp10k": 2.6207,
+          "mean_det_pct": 65.7
+        },
+        "PLD3": {
+          "mean_dZ": 1.09,
+          "mean_dZ_lgo": 1.09,
+          "min_dZ": 0.776,
+          "max_dZ": 1.397,
+          "n_pos": 3,
+          "mean_all_l1p": 1.4711,
+          "mean_all_cp10k": 5.0556,
+          "mean_det_pct": 79.3
+        },
+        "LGALS3BP": {
+          "mean_dZ": 0.239,
+          "mean_dZ_lgo": 0.239,
+          "min_dZ": 0.076,
+          "max_dZ": 0.378,
+          "n_pos": 3,
+          "mean_all_l1p": 1.6106,
+          "mean_all_cp10k": 5.9089,
+          "mean_det_pct": 82.6
+        },
+        "INHBA": {
+          "mean_dZ": 0.626,
+          "mean_dZ_lgo": 0.626,
+          "min_dZ": 0.346,
+          "max_dZ": 1.011,
+          "n_pos": 3,
+          "mean_all_l1p": 0.3518,
+          "mean_all_cp10k": 0.8021,
+          "mean_det_pct": 35.0
+        },
+        "HDAC9": {
+          "mean_dZ": 0.047,
+          "mean_dZ_lgo": 0.047,
+          "min_dZ": -0.099,
+          "max_dZ": 0.166,
+          "n_pos": 2,
+          "mean_all_l1p": 0.0768,
+          "mean_all_cp10k": 0.1359,
+          "mean_det_pct": 10.9
+        },
+        "PRKN": {
+          "mean_dZ": -0.065,
+          "mean_dZ_lgo": -0.065,
+          "min_dZ": -0.093,
+          "max_dZ": -0.04,
+          "n_pos": 0,
+          "mean_all_l1p": 0.0976,
+          "mean_all_cp10k": 0.221,
+          "mean_det_pct": 12.0
+        }
+      }
+    },
+    "Sarcoidosis_2026_GSE262998_All4": {
+      "n_sections": 4,
+      "total_qc_spots": 4961,
+      "genes": {
+        "PLA2G7": {
+          "mean_dZ": 0.996,
+          "mean_dZ_lgo": 0.996,
+          "min_dZ": 0.134,
+          "max_dZ": 1.841,
+          "n_pos": 4,
+          "mean_all_l1p": 0.2958,
+          "mean_all_cp10k": 0.6492,
+          "mean_det_pct": 28.9
+        },
+        "SPP1": {
+          "mean_dZ": 1.114,
+          "mean_dZ_lgo": 0.648,
+          "min_dZ": 0.641,
+          "max_dZ": 2.044,
+          "n_pos": 4,
+          "mean_all_l1p": 0.8467,
+          "mean_all_cp10k": 4.1487,
+          "mean_det_pct": 47.5
+        },
+        "GPNMB": {
+          "mean_dZ": 1.686,
+          "mean_dZ_lgo": 1.24,
+          "min_dZ": 1.405,
+          "max_dZ": 1.951,
+          "n_pos": 4,
+          "mean_all_l1p": 1.0029,
+          "mean_all_cp10k": 3.6058,
+          "mean_det_pct": 55.6
+        },
+        "PSAP": {
+          "mean_dZ": 1.362,
+          "mean_dZ_lgo": 1.14,
+          "min_dZ": 0.77,
+          "max_dZ": 1.82,
+          "n_pos": 4,
+          "mean_all_l1p": 2.9725,
+          "mean_all_cp10k": 28.4309,
+          "mean_det_pct": 90.5
+        },
+        "CTSS": {
+          "mean_dZ": 1.484,
+          "mean_dZ_lgo": 1.099,
+          "min_dZ": 1.178,
+          "max_dZ": 1.737,
+          "n_pos": 4,
+          "mean_all_l1p": 1.3929,
+          "mean_all_cp10k": 5.9768,
+          "mean_det_pct": 65.2
+        },
+        "TREM2": {
+          "mean_dZ": 1.382,
+          "mean_dZ_lgo": 0.746,
+          "min_dZ": 1.21,
+          "max_dZ": 1.53,
+          "n_pos": 4,
+          "mean_all_l1p": 0.3452,
+          "mean_all_cp10k": 0.7965,
+          "mean_det_pct": 32.4
+        },
+        "CHIT1": {
+          "mean_dZ": 1.229,
+          "mean_dZ_lgo": 1.229,
+          "min_dZ": 0.415,
+          "max_dZ": 1.757,
+          "n_pos": 4,
+          "mean_all_l1p": 0.9831,
+          "mean_all_cp10k": 4.1212,
+          "mean_det_pct": 54.2
+        },
+        "CTSK": {
+          "mean_dZ": 0.977,
+          "mean_dZ_lgo": 0.977,
+          "min_dZ": 0.131,
+          "max_dZ": 1.633,
+          "n_pos": 4,
+          "mean_all_l1p": 0.7627,
+          "mean_all_cp10k": 2.4082,
+          "mean_det_pct": 48.4
+        },
+        "MMP9": {
+          "mean_dZ": 1.044,
+          "mean_dZ_lgo": 1.044,
+          "min_dZ": 0.199,
+          "max_dZ": 1.896,
+          "n_pos": 4,
+          "mean_all_l1p": 1.154,
+          "mean_all_cp10k": 5.3349,
+          "mean_det_pct": 56.5
+        },
+        "MMP12": {
+          "mean_dZ": 0.758,
+          "mean_dZ_lgo": 0.758,
+          "min_dZ": -0.051,
+          "max_dZ": 1.556,
+          "n_pos": 3,
+          "mean_all_l1p": 0.2458,
+          "mean_all_cp10k": 0.5834,
+          "mean_det_pct": 23.4
+        },
+        "CD40": {
+          "mean_dZ": 0.466,
+          "mean_dZ_lgo": 0.466,
+          "min_dZ": -0.051,
+          "max_dZ": 0.811,
+          "n_pos": 3,
+          "mean_all_l1p": 0.6314,
+          "mean_all_cp10k": 1.6216,
+          "mean_det_pct": 48.9
+        },
+        "SLAMF7": {
+          "mean_dZ": 0.776,
+          "mean_dZ_lgo": 0.776,
+          "min_dZ": 0.004,
+          "max_dZ": 1.459,
+          "n_pos": 4,
+          "mean_all_l1p": 0.3597,
+          "mean_all_cp10k": 0.8513,
+          "mean_det_pct": 32.4
+        },
+        "CSF2RA": {
+          "mean_dZ": 0.506,
+          "mean_dZ_lgo": 0.506,
+          "min_dZ": -0.041,
+          "max_dZ": 1.105,
+          "n_pos": 3,
+          "mean_all_l1p": 0.236,
+          "mean_all_cp10k": 0.5132,
+          "mean_det_pct": 25.2
+        },
+        "CYP27B1": {
+          "mean_dZ": 0.518,
+          "mean_dZ_lgo": 0.518,
+          "min_dZ": -0.108,
+          "max_dZ": 1.151,
+          "n_pos": 3,
+          "mean_all_l1p": 0.1557,
+          "mean_all_cp10k": 0.3656,
+          "mean_det_pct": 16.8
+        },
+        "IDO1": {
+          "mean_dZ": 0.128,
+          "mean_dZ_lgo": 0.128,
+          "min_dZ": -0.155,
+          "max_dZ": 0.366,
+          "n_pos": 3,
+          "mean_all_l1p": 0.4004,
+          "mean_all_cp10k": 0.9639,
+          "mean_det_pct": 35.2
+        },
+        "GBP1": {
+          "mean_dZ": 0.419,
+          "mean_dZ_lgo": 0.419,
+          "min_dZ": 0.148,
+          "max_dZ": 0.825,
+          "n_pos": 4,
+          "mean_all_l1p": 0.6545,
+          "mean_all_cp10k": 1.7053,
+          "mean_det_pct": 48.8
+        },
+        "CCL18": {
+          "mean_dZ": 0.665,
+          "mean_dZ_lgo": 0.665,
+          "min_dZ": 0.287,
+          "max_dZ": 1.244,
+          "n_pos": 4,
+          "mean_all_l1p": 0.8915,
+          "mean_all_cp10k": 3.6597,
+          "mean_det_pct": 47.3
+        },
+        "COL1A1": {
+          "mean_dZ": 0.358,
+          "mean_dZ_lgo": 0.358,
+          "min_dZ": -0.04,
+          "max_dZ": 1.015,
+          "n_pos": 3,
+          "mean_all_l1p": 1.8553,
+          "mean_all_cp10k": 14.0853,
+          "mean_det_pct": 70.9
+        },
+        "NUPR1": {
+          "mean_dZ": 0.96,
+          "mean_dZ_lgo": 0.96,
+          "min_dZ": 0.279,
+          "max_dZ": 1.225,
+          "n_pos": 4,
+          "mean_all_l1p": 1.6519,
+          "mean_all_cp10k": 7.2276,
+          "mean_det_pct": 74.8
+        },
+        "CYP27A1": {
+          "mean_dZ": 0.918,
+          "mean_dZ_lgo": 0.918,
+          "min_dZ": 0.157,
+          "max_dZ": 1.38,
+          "n_pos": 4,
+          "mean_all_l1p": 0.7325,
+          "mean_all_cp10k": 2.0846,
+          "mean_det_pct": 51.0
+        },
+        "PLD3": {
+          "mean_dZ": 0.809,
+          "mean_dZ_lgo": 0.809,
+          "min_dZ": -0.032,
+          "max_dZ": 1.397,
+          "n_pos": 3,
+          "mean_all_l1p": 1.2417,
+          "mean_all_cp10k": 4.3108,
+          "mean_det_pct": 66.1
+        },
+        "LGALS3BP": {
+          "mean_dZ": 0.251,
+          "mean_dZ_lgo": 0.251,
+          "min_dZ": 0.076,
+          "max_dZ": 0.378,
+          "n_pos": 4,
+          "mean_all_l1p": 1.4605,
+          "mean_all_cp10k": 5.4954,
+          "mean_det_pct": 73.3
+        },
+        "INHBA": {
+          "mean_dZ": 0.511,
+          "mean_dZ_lgo": 0.511,
+          "min_dZ": 0.167,
+          "max_dZ": 1.011,
+          "n_pos": 4,
+          "mean_all_l1p": 0.2985,
+          "mean_all_cp10k": 0.7326,
+          "mean_det_pct": 27.9
+        },
+        "HDAC9": {
+          "mean_dZ": 0.068,
+          "mean_dZ_lgo": 0.068,
+          "min_dZ": -0.099,
+          "max_dZ": 0.166,
+          "n_pos": 3,
+          "mean_all_l1p": 0.076,
+          "mean_all_cp10k": 0.164,
+          "mean_det_pct": 9.1
+        },
+        "PRKN": {
+          "mean_dZ": -0.053,
+          "mean_dZ_lgo": -0.053,
+          "min_dZ": -0.093,
+          "max_dZ": -0.015,
+          "n_pos": 0,
+          "mean_all_l1p": 0.0949,
+          "mean_all_cp10k": 0.2389,
+          "mean_det_pct": 10.1
+        }
+      }
+    },
+    "TB_Granuloma_GSE296400": {
+      "n_sections": 4,
+      "total_qc_spots": 26523,
+      "genes": {
+        "PLA2G7": {
+          "mean_dZ": 1.297,
+          "mean_dZ_lgo": 1.297,
+          "min_dZ": 0.846,
+          "max_dZ": 1.797,
+          "n_pos": 4,
+          "mean_all_l1p": 0.517,
+          "mean_all_cp10k": 1.1689,
+          "mean_det_pct": 44.7
+        },
+        "SPP1": {
+          "mean_dZ": 1.392,
+          "mean_dZ_lgo": 0.773,
+          "min_dZ": 0.71,
+          "max_dZ": 2.126,
+          "n_pos": 4,
+          "mean_all_l1p": 1.2446,
+          "mean_all_cp10k": 14.715,
+          "mean_det_pct": 51.7
+        },
+        "GPNMB": {
+          "mean_dZ": 1.792,
+          "mean_dZ_lgo": 1.522,
+          "min_dZ": 1.579,
+          "max_dZ": 1.995,
+          "n_pos": 4,
+          "mean_all_l1p": 1.0394,
+          "mean_all_cp10k": 3.1829,
+          "mean_det_pct": 66.1
+        },
+        "PSAP": {
+          "mean_dZ": 1.458,
+          "mean_dZ_lgo": 1.313,
+          "min_dZ": 1.288,
+          "max_dZ": 1.615,
+          "n_pos": 4,
+          "mean_all_l1p": 2.3094,
+          "mean_all_cp10k": 13.7758,
+          "mean_det_pct": 85.3
+        },
+        "CTSS": {
+          "mean_dZ": 1.652,
+          "mean_dZ_lgo": 1.481,
+          "min_dZ": 1.489,
+          "max_dZ": 1.852,
+          "n_pos": 4,
+          "mean_all_l1p": 1.9201,
+          "mean_all_cp10k": 9.5985,
+          "mean_det_pct": 80.5
+        },
+        "TREM2": {
+          "mean_dZ": 1.415,
+          "mean_dZ_lgo": 0.764,
+          "min_dZ": 1.062,
+          "max_dZ": 1.729,
+          "n_pos": 4,
+          "mean_all_l1p": 0.1922,
+          "mean_all_cp10k": 0.4169,
+          "mean_det_pct": 21.6
+        },
+        "CHIT1": {
+          "mean_dZ": 1.152,
+          "mean_dZ_lgo": 1.152,
+          "min_dZ": 0.503,
+          "max_dZ": 1.794,
+          "n_pos": 4,
+          "mean_all_l1p": 0.2335,
+          "mean_all_cp10k": 0.6354,
+          "mean_det_pct": 20.8
+        },
+        "CTSK": {
+          "mean_dZ": 0.628,
+          "mean_dZ_lgo": 0.628,
+          "min_dZ": 0.255,
+          "max_dZ": 1.241,
+          "n_pos": 4,
+          "mean_all_l1p": 0.5164,
+          "mean_all_cp10k": 1.2339,
+          "mean_det_pct": 46.6
+        },
+        "MMP9": {
+          "mean_dZ": 1.348,
+          "mean_dZ_lgo": 1.348,
+          "min_dZ": 0.746,
+          "max_dZ": 2.011,
+          "n_pos": 4,
+          "mean_all_l1p": 0.9289,
+          "mean_all_cp10k": 3.5663,
+          "mean_det_pct": 51.1
+        },
+        "MMP12": {
+          "mean_dZ": 0.599,
+          "mean_dZ_lgo": 0.599,
+          "min_dZ": 0.214,
+          "max_dZ": 1.111,
+          "n_pos": 4,
+          "mean_all_l1p": 0.1706,
+          "mean_all_cp10k": 0.4398,
+          "mean_det_pct": 16.7
+        },
+        "CD40": {
+          "mean_dZ": 0.784,
+          "mean_dZ_lgo": 0.784,
+          "min_dZ": 0.547,
+          "max_dZ": 1.273,
+          "n_pos": 4,
+          "mean_all_l1p": 0.602,
+          "mean_all_cp10k": 1.3467,
+          "mean_det_pct": 51.2
+        },
+        "SLAMF7": {
+          "mean_dZ": 0.805,
+          "mean_dZ_lgo": 0.805,
+          "min_dZ": 0.365,
+          "max_dZ": 1.106,
+          "n_pos": 4,
+          "mean_all_l1p": 0.4258,
+          "mean_all_cp10k": 0.8783,
+          "mean_det_pct": 41.6
+        },
+        "CSF2RA": {
+          "mean_dZ": 0.618,
+          "mean_dZ_lgo": 0.618,
+          "min_dZ": 0.363,
+          "max_dZ": 1.066,
+          "n_pos": 4,
+          "mean_all_l1p": 0.5186,
+          "mean_all_cp10k": 1.1544,
+          "mean_det_pct": 48.3
+        },
+        "CYP27B1": {
+          "mean_dZ": 0.162,
+          "mean_dZ_lgo": 0.162,
+          "min_dZ": 0.042,
+          "max_dZ": 0.324,
+          "n_pos": 4,
+          "mean_all_l1p": 0.0381,
+          "mean_all_cp10k": 0.08,
+          "mean_det_pct": 6.0
+        },
+        "IDO1": {
+          "mean_dZ": 0.795,
+          "mean_dZ_lgo": 0.795,
+          "min_dZ": 0.207,
+          "max_dZ": 1.233,
+          "n_pos": 4,
+          "mean_all_l1p": 0.9074,
+          "mean_all_cp10k": 3.3942,
+          "mean_det_pct": 54.2
+        },
+        "GBP1": {
+          "mean_dZ": 0.831,
+          "mean_dZ_lgo": 0.831,
+          "min_dZ": 0.71,
+          "max_dZ": 0.954,
+          "n_pos": 4,
+          "mean_all_l1p": 1.3034,
+          "mean_all_cp10k": 4.5223,
+          "mean_det_pct": 70.7
+        },
+        "CCL18": {
+          "mean_dZ": 0.67,
+          "mean_dZ_lgo": 0.67,
+          "min_dZ": 0.364,
+          "max_dZ": 1.29,
+          "n_pos": 4,
+          "mean_all_l1p": 0.5045,
+          "mean_all_cp10k": 1.5859,
+          "mean_det_pct": 36.6
+        },
+        "COL1A1": {
+          "mean_dZ": 0.148,
+          "mean_dZ_lgo": 0.148,
+          "min_dZ": -0.346,
+          "max_dZ": 0.557,
+          "n_pos": 3,
+          "mean_all_l1p": 2.8434,
+          "mean_all_cp10k": 48.4224,
+          "mean_det_pct": 86.0
+        },
+        "NUPR1": {
+          "mean_dZ": 1.454,
+          "mean_dZ_lgo": 1.454,
+          "min_dZ": 1.085,
+          "max_dZ": 1.847,
+          "n_pos": 4,
+          "mean_all_l1p": 1.4182,
+          "mean_all_cp10k": 6.5822,
+          "mean_det_pct": 74.6
+        },
+        "CYP27A1": {
+          "mean_dZ": 1.075,
+          "mean_dZ_lgo": 1.075,
+          "min_dZ": 0.619,
+          "max_dZ": 1.664,
+          "n_pos": 4,
+          "mean_all_l1p": 0.357,
+          "mean_all_cp10k": 0.7957,
+          "mean_det_pct": 35.6
+        },
+        "PLD3": {
+          "mean_dZ": 1.334,
+          "mean_dZ_lgo": 1.334,
+          "min_dZ": 1.163,
+          "max_dZ": 1.452,
+          "n_pos": 4,
+          "mean_all_l1p": 1.3975,
+          "mean_all_cp10k": 4.8218,
+          "mean_det_pct": 75.6
+        },
+        "LGALS3BP": {
+          "mean_dZ": 0.882,
+          "mean_dZ_lgo": 0.882,
+          "min_dZ": 0.763,
+          "max_dZ": 1.009,
+          "n_pos": 4,
+          "mean_all_l1p": 1.4798,
+          "mean_all_cp10k": 5.1285,
+          "mean_det_pct": 78.5
+        },
+        "INHBA": {
+          "mean_dZ": 0.938,
+          "mean_dZ_lgo": 0.938,
+          "min_dZ": 0.548,
+          "max_dZ": 1.236,
+          "n_pos": 4,
+          "mean_all_l1p": 0.6857,
+          "mean_all_cp10k": 2.4301,
+          "mean_det_pct": 46.2
+        },
+        "HDAC9": {
+          "mean_dZ": -0.179,
+          "mean_dZ_lgo": -0.179,
+          "min_dZ": -0.362,
+          "max_dZ": -0.063,
+          "n_pos": 0,
+          "mean_all_l1p": 0.1417,
+          "mean_all_cp10k": 0.2748,
+          "mean_det_pct": 19.5
+        },
+        "PRKN": {
+          "mean_dZ": -0.106,
+          "mean_dZ_lgo": -0.106,
+          "min_dZ": -0.189,
+          "max_dZ": -0.02,
+          "n_pos": 0,
+          "mean_all_l1p": 0.0613,
+          "mean_all_cp10k": 0.1514,
+          "mean_det_pct": 7.1
+        }
+      }
+    },
+    "IPF_MyeloidNiche_GSE285246": {
+      "n_sections": 9,
+      "total_qc_spots": 21450,
+      "genes": {
+        "PLA2G7": {
+          "mean_dZ": 0.689,
+          "mean_dZ_lgo": 0.689,
+          "min_dZ": 0.378,
+          "max_dZ": 1.081,
+          "n_pos": 9,
+          "mean_all_l1p": 0.0566,
+          "mean_all_cp10k": 0.1253,
+          "mean_det_pct": 5.3
+        },
+        "SPP1": {
+          "mean_dZ": 1.407,
+          "mean_dZ_lgo": 0.916,
+          "min_dZ": 1.092,
+          "max_dZ": 1.975,
+          "n_pos": 9,
+          "mean_all_l1p": 0.5149,
+          "mean_all_cp10k": 2.5244,
+          "mean_det_pct": 30.5
+        },
+        "GPNMB": {
+          "mean_dZ": 1.726,
+          "mean_dZ_lgo": 1.301,
+          "min_dZ": 1.472,
+          "max_dZ": 2.023,
+          "n_pos": 9,
+          "mean_all_l1p": 0.6768,
+          "mean_all_cp10k": 2.2259,
+          "mean_det_pct": 44.0
+        },
+        "PSAP": {
+          "mean_dZ": 1.412,
+          "mean_dZ_lgo": 1.105,
+          "min_dZ": 1.037,
+          "max_dZ": 1.926,
+          "n_pos": 9,
+          "mean_all_l1p": 2.4152,
+          "mean_all_cp10k": 14.0314,
+          "mean_det_pct": 92.3
+        },
+        "CTSS": {
+          "mean_dZ": 1.417,
+          "mean_dZ_lgo": 0.959,
+          "min_dZ": 0.94,
+          "max_dZ": 1.746,
+          "n_pos": 9,
+          "mean_all_l1p": 0.7011,
+          "mean_all_cp10k": 2.0431,
+          "mean_det_pct": 46.4
+        },
+        "TREM2": {
+          "mean_dZ": 1.568,
+          "mean_dZ_lgo": 0.986,
+          "min_dZ": 1.354,
+          "max_dZ": 1.926,
+          "n_pos": 9,
+          "mean_all_l1p": 0.1177,
+          "mean_all_cp10k": 0.2717,
+          "mean_det_pct": 10.3
+        },
+        "CHIT1": {
+          "mean_dZ": 0.866,
+          "mean_dZ_lgo": 0.866,
+          "min_dZ": 0.261,
+          "max_dZ": 1.589,
+          "n_pos": 9,
+          "mean_all_l1p": 0.1138,
+          "mean_all_cp10k": 0.3313,
+          "mean_det_pct": 8.3
+        },
+        "CTSK": {
+          "mean_dZ": 0.529,
+          "mean_dZ_lgo": 0.529,
+          "min_dZ": 0.065,
+          "max_dZ": 1.069,
+          "n_pos": 9,
+          "mean_all_l1p": 0.2638,
+          "mean_all_cp10k": 0.6773,
+          "mean_det_pct": 21.4
+        },
+        "MMP9": {
+          "mean_dZ": 0.564,
+          "mean_dZ_lgo": 0.564,
+          "min_dZ": 0.114,
+          "max_dZ": 1.277,
+          "n_pos": 9,
+          "mean_all_l1p": 0.1236,
+          "mean_all_cp10k": 0.3626,
+          "mean_det_pct": 9.3
+        },
+        "MMP12": {
+          "mean_dZ": 0.189,
+          "mean_dZ_lgo": 0.189,
+          "min_dZ": 0.04,
+          "max_dZ": 0.521,
+          "n_pos": 9,
+          "mean_all_l1p": 0.0097,
+          "mean_all_cp10k": 0.023,
+          "mean_det_pct": 0.9
+        },
+        "CD40": {
+          "mean_dZ": 0.139,
+          "mean_dZ_lgo": 0.139,
+          "min_dZ": -0.012,
+          "max_dZ": 0.346,
+          "n_pos": 8,
+          "mean_all_l1p": 0.1428,
+          "mean_all_cp10k": 0.306,
+          "mean_det_pct": 14.0
+        },
+        "SLAMF7": {
+          "mean_dZ": 0.172,
+          "mean_dZ_lgo": 0.172,
+          "min_dZ": 0.06,
+          "max_dZ": 0.346,
+          "n_pos": 9,
+          "mean_all_l1p": 0.1809,
+          "mean_all_cp10k": 0.4032,
+          "mean_det_pct": 16.0
+        },
+        "CSF2RA": {
+          "mean_dZ": 0.276,
+          "mean_dZ_lgo": 0.276,
+          "min_dZ": 0.103,
+          "max_dZ": 0.438,
+          "n_pos": 9,
+          "mean_all_l1p": 0.0387,
+          "mean_all_cp10k": 0.0827,
+          "mean_det_pct": 4.0
+        },
+        "CYP27B1": {
+          "mean_dZ": 0.082,
+          "mean_dZ_lgo": 0.082,
+          "min_dZ": -0.078,
+          "max_dZ": 0.216,
+          "n_pos": 6,
+          "mean_all_l1p": 0.0086,
+          "mean_all_cp10k": 0.018,
+          "mean_det_pct": 0.9
+        },
+        "IDO1": {
+          "mean_dZ": 0.073,
+          "mean_dZ_lgo": 0.073,
+          "min_dZ": -0.077,
+          "max_dZ": 0.328,
+          "n_pos": 6,
+          "mean_all_l1p": 0.0338,
+          "mean_all_cp10k": 0.0719,
+          "mean_det_pct": 3.3
+        },
+        "GBP1": {
+          "mean_dZ": 0.154,
+          "mean_dZ_lgo": 0.154,
+          "min_dZ": -0.042,
+          "max_dZ": 0.38,
+          "n_pos": 8,
+          "mean_all_l1p": 0.1953,
+          "mean_all_cp10k": 0.4638,
+          "mean_det_pct": 17.0
+        },
+        "CCL18": {
+          "mean_dZ": 1.332,
+          "mean_dZ_lgo": 1.332,
+          "min_dZ": 0.966,
+          "max_dZ": 1.573,
+          "n_pos": 9,
+          "mean_all_l1p": 0.5554,
+          "mean_all_cp10k": 1.9466,
+          "mean_det_pct": 35.3
+        },
+        "COL1A1": {
+          "mean_dZ": -0.054,
+          "mean_dZ_lgo": -0.054,
+          "min_dZ": -0.514,
+          "max_dZ": 0.247,
+          "n_pos": 3,
+          "mean_all_l1p": 1.7067,
+          "mean_all_cp10k": 10.5481,
+          "mean_det_pct": 77.3
+        },
+        "NUPR1": {
+          "mean_dZ": 0.364,
+          "mean_dZ_lgo": 0.364,
+          "min_dZ": 0.057,
+          "max_dZ": 0.719,
+          "n_pos": 9,
+          "mean_all_l1p": 0.8403,
+          "mean_all_cp10k": 2.4154,
+          "mean_det_pct": 55.0
+        },
+        "CYP27A1": {
+          "mean_dZ": 0.925,
+          "mean_dZ_lgo": 0.925,
+          "min_dZ": 0.401,
+          "max_dZ": 1.542,
+          "n_pos": 9,
+          "mean_all_l1p": 0.2823,
+          "mean_all_cp10k": 0.6858,
+          "mean_det_pct": 23.3
+        },
+        "PLD3": {
+          "mean_dZ": 0.628,
+          "mean_dZ_lgo": 0.628,
+          "min_dZ": 0.333,
+          "max_dZ": 1.243,
+          "n_pos": 9,
+          "mean_all_l1p": 0.836,
+          "mean_all_cp10k": 2.4271,
+          "mean_det_pct": 54.5
+        },
+        "LGALS3BP": {
+          "mean_dZ": 0.155,
+          "mean_dZ_lgo": 0.155,
+          "min_dZ": 0.053,
+          "max_dZ": 0.299,
+          "n_pos": 9,
+          "mean_all_l1p": 1.0729,
+          "mean_all_cp10k": 3.2958,
+          "mean_det_pct": 63.9
+        },
+        "INHBA": {
+          "mean_dZ": 0.176,
+          "mean_dZ_lgo": 0.176,
+          "min_dZ": -0.13,
+          "max_dZ": 0.717,
+          "n_pos": 7,
+          "mean_all_l1p": 0.1237,
+          "mean_all_cp10k": 0.2996,
+          "mean_det_pct": 10.2
+        },
+        "HDAC9": {
+          "mean_dZ": -0.005,
+          "mean_dZ_lgo": -0.005,
+          "min_dZ": -0.099,
+          "max_dZ": 0.062,
+          "n_pos": 4,
+          "mean_all_l1p": 0.0486,
+          "mean_all_cp10k": 0.1102,
+          "mean_det_pct": 4.6
+        },
+        "PRKN": {
+          "mean_dZ": -0.038,
+          "mean_dZ_lgo": -0.038,
+          "min_dZ": -0.1,
+          "max_dZ": 0.04,
+          "n_pos": 2,
+          "mean_all_l1p": 0.0074,
+          "mean_all_cp10k": 0.0147,
+          "mean_det_pct": 0.8
+        }
+      }
+    },
+    "IPF_FibroticFoci_GSE285246": {
+      "n_sections": 9,
+      "total_qc_spots": 21450,
+      "genes": {
+        "PLA2G7": {
+          "mean_dZ": -0.046,
+          "mean_dZ_lgo": -0.046,
+          "min_dZ": -0.224,
+          "max_dZ": 0.131,
+          "n_pos": 2,
+          "mean_all_l1p": 0.0566,
+          "mean_all_cp10k": 0.1253,
+          "mean_det_pct": 5.3
+        },
+        "SPP1": {
+          "mean_dZ": -0.159,
+          "mean_dZ_lgo": -0.159,
+          "min_dZ": -0.495,
+          "max_dZ": 0.045,
+          "n_pos": 2,
+          "mean_all_l1p": 0.5149,
+          "mean_all_cp10k": 2.5244,
+          "mean_det_pct": 30.5
+        },
+        "GPNMB": {
+          "mean_dZ": 0.072,
+          "mean_dZ_lgo": 0.072,
+          "min_dZ": -0.116,
+          "max_dZ": 0.315,
+          "n_pos": 4,
+          "mean_all_l1p": 0.6768,
+          "mean_all_cp10k": 2.2259,
+          "mean_det_pct": 44.0
+        },
+        "PSAP": {
+          "mean_dZ": 0.12,
+          "mean_dZ_lgo": 0.12,
+          "min_dZ": -0.071,
+          "max_dZ": 0.279,
+          "n_pos": 7,
+          "mean_all_l1p": 2.4152,
+          "mean_all_cp10k": 14.0314,
+          "mean_det_pct": 92.3
+        },
+        "CTSS": {
+          "mean_dZ": -0.265,
+          "mean_dZ_lgo": -0.265,
+          "min_dZ": -0.467,
+          "max_dZ": 0.061,
+          "n_pos": 1,
+          "mean_all_l1p": 0.7011,
+          "mean_all_cp10k": 2.0431,
+          "mean_det_pct": 46.4
+        },
+        "TREM2": {
+          "mean_dZ": -0.013,
+          "mean_dZ_lgo": -0.013,
+          "min_dZ": -0.152,
+          "max_dZ": 0.163,
+          "n_pos": 4,
+          "mean_all_l1p": 0.1177,
+          "mean_all_cp10k": 0.2717,
+          "mean_det_pct": 10.3
+        },
+        "CHIT1": {
+          "mean_dZ": -0.116,
+          "mean_dZ_lgo": -0.116,
+          "min_dZ": -0.237,
+          "max_dZ": -0.03,
+          "n_pos": 0,
+          "mean_all_l1p": 0.1138,
+          "mean_all_cp10k": 0.3313,
+          "mean_det_pct": 8.3
+        },
+        "CTSK": {
+          "mean_dZ": 0.333,
+          "mean_dZ_lgo": 0.333,
+          "min_dZ": 0.023,
+          "max_dZ": 0.599,
+          "n_pos": 9,
+          "mean_all_l1p": 0.2638,
+          "mean_all_cp10k": 0.6773,
+          "mean_det_pct": 21.4
+        },
+        "MMP9": {
+          "mean_dZ": -0.057,
+          "mean_dZ_lgo": -0.057,
+          "min_dZ": -0.224,
+          "max_dZ": 0.091,
+          "n_pos": 2,
+          "mean_all_l1p": 0.1236,
+          "mean_all_cp10k": 0.3626,
+          "mean_det_pct": 9.3
+        },
+        "MMP12": {
+          "mean_dZ": -0.028,
+          "mean_dZ_lgo": -0.028,
+          "min_dZ": -0.175,
+          "max_dZ": 0.094,
+          "n_pos": 3,
+          "mean_all_l1p": 0.0097,
+          "mean_all_cp10k": 0.023,
+          "mean_det_pct": 0.9
+        },
+        "CD40": {
+          "mean_dZ": -0.098,
+          "mean_dZ_lgo": -0.098,
+          "min_dZ": -0.223,
+          "max_dZ": 0.016,
+          "n_pos": 1,
+          "mean_all_l1p": 0.1428,
+          "mean_all_cp10k": 0.306,
+          "mean_det_pct": 14.0
+        },
+        "SLAMF7": {
+          "mean_dZ": -0.025,
+          "mean_dZ_lgo": -0.025,
+          "min_dZ": -0.213,
+          "max_dZ": 0.178,
+          "n_pos": 5,
+          "mean_all_l1p": 0.1809,
+          "mean_all_cp10k": 0.4032,
+          "mean_det_pct": 16.0
+        },
+        "CSF2RA": {
+          "mean_dZ": 0.038,
+          "mean_dZ_lgo": 0.038,
+          "min_dZ": -0.033,
+          "max_dZ": 0.137,
+          "n_pos": 7,
+          "mean_all_l1p": 0.0387,
+          "mean_all_cp10k": 0.0827,
+          "mean_det_pct": 4.0
+        },
+        "CYP27B1": {
+          "mean_dZ": -0.031,
+          "mean_dZ_lgo": -0.031,
+          "min_dZ": -0.102,
+          "max_dZ": 0.106,
+          "n_pos": 3,
+          "mean_all_l1p": 0.0086,
+          "mean_all_cp10k": 0.018,
+          "mean_det_pct": 0.9
+        },
+        "IDO1": {
+          "mean_dZ": -0.017,
+          "mean_dZ_lgo": -0.017,
+          "min_dZ": -0.212,
+          "max_dZ": 0.099,
+          "n_pos": 4,
+          "mean_all_l1p": 0.0338,
+          "mean_all_cp10k": 0.0719,
+          "mean_det_pct": 3.3
+        },
+        "GBP1": {
+          "mean_dZ": -0.018,
+          "mean_dZ_lgo": -0.018,
+          "min_dZ": -0.219,
+          "max_dZ": 0.137,
+          "n_pos": 4,
+          "mean_all_l1p": 0.1953,
+          "mean_all_cp10k": 0.4638,
+          "mean_det_pct": 17.0
+        },
+        "CCL18": {
+          "mean_dZ": -0.079,
+          "mean_dZ_lgo": -0.079,
+          "min_dZ": -0.224,
+          "max_dZ": 0.217,
+          "n_pos": 1,
+          "mean_all_l1p": 0.5554,
+          "mean_all_cp10k": 1.9466,
+          "mean_det_pct": 35.3
+        },
+        "COL1A1": {
+          "mean_dZ": 1.626,
+          "mean_dZ_lgo": 1.2,
+          "min_dZ": 1.371,
+          "max_dZ": 1.985,
+          "n_pos": 9,
+          "mean_all_l1p": 1.7067,
+          "mean_all_cp10k": 10.5481,
+          "mean_det_pct": 77.3
+        },
+        "NUPR1": {
+          "mean_dZ": 0.08,
+          "mean_dZ_lgo": 0.08,
+          "min_dZ": -0.229,
+          "max_dZ": 0.249,
+          "n_pos": 7,
+          "mean_all_l1p": 0.8403,
+          "mean_all_cp10k": 2.4154,
+          "mean_det_pct": 55.0
+        },
+        "CYP27A1": {
+          "mean_dZ": -0.085,
+          "mean_dZ_lgo": -0.085,
+          "min_dZ": -0.319,
+          "max_dZ": 0.074,
+          "n_pos": 3,
+          "mean_all_l1p": 0.2823,
+          "mean_all_cp10k": 0.6858,
+          "mean_det_pct": 23.3
+        },
+        "PLD3": {
+          "mean_dZ": 0.104,
+          "mean_dZ_lgo": 0.104,
+          "min_dZ": -0.342,
+          "max_dZ": 0.304,
+          "n_pos": 8,
+          "mean_all_l1p": 0.836,
+          "mean_all_cp10k": 2.4271,
+          "mean_det_pct": 54.5
+        },
+        "LGALS3BP": {
+          "mean_dZ": 0.063,
+          "mean_dZ_lgo": 0.063,
+          "min_dZ": -0.057,
+          "max_dZ": 0.15,
+          "n_pos": 7,
+          "mean_all_l1p": 1.0729,
+          "mean_all_cp10k": 3.2958,
+          "mean_det_pct": 63.9
+        },
+        "INHBA": {
+          "mean_dZ": 0.383,
+          "mean_dZ_lgo": 0.383,
+          "min_dZ": 0.114,
+          "max_dZ": 0.751,
+          "n_pos": 9,
+          "mean_all_l1p": 0.1237,
+          "mean_all_cp10k": 0.2996,
+          "mean_det_pct": 10.2
+        },
+        "HDAC9": {
+          "mean_dZ": 0.111,
+          "mean_dZ_lgo": 0.111,
+          "min_dZ": -0.053,
+          "max_dZ": 0.261,
+          "n_pos": 8,
+          "mean_all_l1p": 0.0486,
+          "mean_all_cp10k": 0.1102,
+          "mean_det_pct": 4.6
+        },
+        "PRKN": {
+          "mean_dZ": -0.001,
+          "mean_dZ_lgo": -0.001,
+          "min_dZ": -0.07,
+          "max_dZ": 0.089,
+          "n_pos": 3,
+          "mean_all_l1p": 0.0074,
+          "mean_all_cp10k": 0.0147,
+          "mean_det_pct": 0.8
+        }
+      }
+    },
+    "IPF_3Donor_Collapsed_PLA2G7": {
+      "n_donors": 3,
+      "myeloid_donor_means": {
+        "JKPF1": 0.568,
+        "JKPF2": 0.726,
+        "JKPF3": 0.721
+      },
+      "myeloid_3donor_mean": 0.672,
+      "fib_donor_means": {
+        "JKPF1": 0.061,
+        "JKPF2": -0.018,
+        "JKPF3": -0.12
+      },
+      "fib_3donor_mean": -0.026
+    },
+    "GSE262998_sarc3_vs_ctrl1": {
+      "PLA2G7": {
+        "sarc_donors_cp10k": [
+          0.786,
+          0.848,
+          0.906
+        ],
+        "sarc_mean_cp10k": 0.846,
+        "ctrl_cp10k": 0.057,
+        "linear_fc": 14.73,
+        "sarc_donors_det_pct": [
+          25.8,
+          57.3,
+          31.8
+        ],
+        "ctrl_det_pct": 0.9,
+        "log1p_ratio_legacy": 23.88
+      },
+      "SPP1": {
+        "sarc_donors_cp10k": [
+          2.202,
+          5.257,
+          9.1
+        ],
+        "sarc_mean_cp10k": 5.52,
+        "ctrl_cp10k": 0.036,
+        "linear_fc": 153.07,
+        "sarc_donors_det_pct": [
+          33.4,
+          82.1,
+          74.0
+        ],
+        "ctrl_det_pct": 0.5,
+        "log1p_ratio_legacy": 114.05
+      },
+      "GPNMB": {
+        "sarc_donors_cp10k": [
+          4.518,
+          6.137,
+          3.323
+        ],
+        "sarc_mean_cp10k": 4.659,
+        "ctrl_cp10k": 0.445,
+        "linear_fc": 10.47,
+        "sarc_donors_det_pct": [
+          60.3,
+          95.7,
+          60.4
+        ],
+        "ctrl_det_pct": 6.1,
+        "log1p_ratio_legacy": 10.42
+      },
+      "PSAP": {
+        "sarc_donors_cp10k": [
+          24.083,
+          37.996,
+          40.928
+        ],
+        "sarc_mean_cp10k": 34.335,
+        "ctrl_cp10k": 10.717,
+        "linear_fc": 3.2,
+        "sarc_donors_det_pct": [
+          92.2,
+          99.8,
+          96.9
+        ],
+        "ctrl_det_pct": 73.0,
+        "log1p_ratio_legacy": 1.75
+      },
+      "CTSS": {
+        "sarc_donors_cp10k": [
+          6.48,
+          9.132,
+          7.276
+        ],
+        "sarc_mean_cp10k": 7.629,
+        "ctrl_cp10k": 1.019,
+        "linear_fc": 7.49,
+        "sarc_donors_det_pct": [
+          72.5,
+          97.5,
+          76.8
+        ],
+        "ctrl_det_pct": 14.1,
+        "log1p_ratio_legacy": 6.2
+      },
+      "TREM2": {
+        "sarc_donors_cp10k": [
+          0.675,
+          1.284,
+          1.035
+        ],
+        "sarc_mean_cp10k": 0.998,
+        "ctrl_cp10k": 0.192,
+        "linear_fc": 5.19,
+        "sarc_donors_det_pct": [
+          25.6,
+          69.6,
+          31.6
+        ],
+        "ctrl_det_pct": 2.6,
+        "log1p_ratio_legacy": 8.33
+      },
+      "CHIT1": {
+        "sarc_donors_cp10k": [
+          5.919,
+          4.149,
+          6.355
+        ],
+        "sarc_mean_cp10k": 5.474,
+        "ctrl_cp10k": 0.062,
+        "linear_fc": 88.37,
+        "sarc_donors_det_pct": [
+          58.3,
+          88.3,
+          69.4
+        ],
+        "ctrl_det_pct": 0.8,
+        "log1p_ratio_legacy": 78.31
+      },
+      "CTSK": {
+        "sarc_donors_cp10k": [
+          2.192,
+          4.064,
+          3.034
+        ],
+        "sarc_mean_cp10k": 3.097,
+        "ctrl_cp10k": 0.343,
+        "linear_fc": 9.03,
+        "sarc_donors_det_pct": [
+          44.4,
+          89.2,
+          55.5
+        ],
+        "ctrl_det_pct": 4.6,
+        "log1p_ratio_legacy": 10.51
+      },
+      "MMP9": {
+        "sarc_donors_cp10k": [
+          5.839,
+          6.952,
+          8.428
+        ],
+        "sarc_mean_cp10k": 7.073,
+        "ctrl_cp10k": 0.12,
+        "linear_fc": 58.91,
+        "sarc_donors_det_pct": [
+          58.3,
+          92.9,
+          73.3
+        ],
+        "ctrl_det_pct": 1.4,
+        "log1p_ratio_legacy": 49.3
+      },
+      "MMP12": {
+        "sarc_donors_cp10k": [
+          0.48,
+          0.687,
+          1.162
+        ],
+        "sarc_mean_cp10k": 0.776,
+        "ctrl_cp10k": 0.005,
+        "linear_fc": 147.65,
+        "sarc_donors_det_pct": [
+          16.9,
+          43.1,
+          33.5
+        ],
+        "ctrl_det_pct": 0.1,
+        "log1p_ratio_legacy": 227.2
+      },
+      "CD40": {
+        "sarc_donors_cp10k": [
+          1.87,
+          1.78,
+          2.118
+        ],
+        "sarc_mean_cp10k": 1.923,
+        "ctrl_cp10k": 0.719,
+        "linear_fc": 2.68,
+        "sarc_donors_det_pct": [
+          51.9,
+          80.0,
+          53.3
+        ],
+        "ctrl_det_pct": 10.3,
+        "log1p_ratio_legacy": 3.75
+      },
+      "SLAMF7": {
+        "sarc_donors_cp10k": [
+          1.112,
+          1.353,
+          0.897
+        ],
+        "sarc_mean_cp10k": 1.12,
+        "ctrl_cp10k": 0.044,
+        "linear_fc": 25.46,
+        "sarc_donors_det_pct": [
+          28.9,
+          69.0,
+          31.0
+        ],
+        "ctrl_det_pct": 0.7,
+        "log1p_ratio_legacy": 36.05
+      },
+      "CSF2RA": {
+        "sarc_donors_cp10k": [
+          0.586,
+          0.696,
+          0.549
+        ],
+        "sarc_mean_cp10k": 0.61,
+        "ctrl_cp10k": 0.222,
+        "linear_fc": 2.75,
+        "sarc_donors_det_pct": [
+          24.2,
+          52.6,
+          20.9
+        ],
+        "ctrl_det_pct": 3.0,
+        "log1p_ratio_legacy": 4.76
+      },
+      "CYP27B1": {
+        "sarc_donors_cp10k": [
+          0.368,
+          0.402,
+          0.661
+        ],
+        "sarc_mean_cp10k": 0.477,
+        "ctrl_cp10k": 0.031,
+        "linear_fc": 15.36,
+        "sarc_donors_det_pct": [
+          12.5,
+          33.0,
+          21.2
+        ],
+        "ctrl_det_pct": 0.3,
+        "log1p_ratio_legacy": 30.03
+      },
+      "IDO1": {
+        "sarc_donors_cp10k": [
+          0.912,
+          1.486,
+          1.398
+        ],
+        "sarc_mean_cp10k": 1.265,
+        "ctrl_cp10k": 0.06,
+        "linear_fc": 21.07,
+        "sarc_donors_det_pct": [
+          32.0,
+          69.5,
+          38.0
+        ],
+        "ctrl_det_pct": 1.0,
+        "log1p_ratio_legacy": 26.83
+      },
+      "GBP1": {
+        "sarc_donors_cp10k": [
+          1.558,
+          2.545,
+          2.028
+        ],
+        "sarc_mean_cp10k": 2.044,
+        "ctrl_cp10k": 0.69,
+        "linear_fc": 2.96,
+        "sarc_donors_det_pct": [
+          48.8,
+          85.3,
+          51.4
+        ],
+        "ctrl_det_pct": 9.6,
+        "log1p_ratio_legacy": 4.19
+      },
+      "CCL18": {
+        "sarc_donors_cp10k": [
+          1.398,
+          10.052,
+          2.79
+        ],
+        "sarc_mean_cp10k": 4.747,
+        "ctrl_cp10k": 0.399,
+        "linear_fc": 11.89,
+        "sarc_donors_det_pct": [
+          36.6,
+          97.3,
+          50.6
+        ],
+        "ctrl_det_pct": 4.8,
+        "log1p_ratio_legacy": 11.48
+      },
+      "COL1A1": {
+        "sarc_donors_cp10k": [
+          3.721,
+          31.177,
+          17.687
+        ],
+        "sarc_mean_cp10k": 17.528,
+        "ctrl_cp10k": 3.756,
+        "linear_fc": 4.67,
+        "sarc_donors_det_pct": [
+          59.8,
+          99.4,
+          84.9
+        ],
+        "ctrl_det_pct": 39.5,
+        "log1p_ratio_legacy": 2.46
+      },
+      "NUPR1": {
+        "sarc_donors_cp10k": [
+          6.442,
+          8.098,
+          9.947
+        ],
+        "sarc_mean_cp10k": 8.162,
+        "ctrl_cp10k": 4.423,
+        "linear_fc": 1.85,
+        "sarc_donors_det_pct": [
+          77.3,
+          97.9,
+          80.0
+        ],
+        "ctrl_det_pct": 44.0,
+        "log1p_ratio_legacy": 1.86
+      },
+      "CYP27A1": {
+        "sarc_donors_cp10k": [
+          2.347,
+          2.641,
+          2.874
+        ],
+        "sarc_mean_cp10k": 2.621,
+        "ctrl_cp10k": 0.476,
+        "linear_fc": 5.5,
+        "sarc_donors_det_pct": [
+          52.5,
+          85.8,
+          58.8
+        ],
+        "ctrl_det_pct": 6.8,
+        "log1p_ratio_legacy": 6.87
+      },
+      "PLD3": {
+        "sarc_donors_cp10k": [
+          4.059,
+          5.949,
+          5.159
+        ],
+        "sarc_mean_cp10k": 5.056,
+        "ctrl_cp10k": 2.076,
+        "linear_fc": 2.44,
+        "sarc_donors_det_pct": [
+          66.7,
+          96.8,
+          74.5
+        ],
+        "ctrl_det_pct": 26.5,
+        "log1p_ratio_legacy": 2.66
+      },
+      "LGALS3BP": {
+        "sarc_donors_cp10k": [
+          4.57,
+          5.484,
+          7.672
+        ],
+        "sarc_mean_cp10k": 5.909,
+        "ctrl_cp10k": 4.255,
+        "linear_fc": 1.39,
+        "sarc_donors_det_pct": [
+          70.0,
+          96.8,
+          81.0
+        ],
+        "ctrl_det_pct": 45.2,
+        "log1p_ratio_legacy": 1.59
+      },
+      "INHBA": {
+        "sarc_donors_cp10k": [
+          0.554,
+          0.686,
+          1.167
+        ],
+        "sarc_mean_cp10k": 0.802,
+        "ctrl_cp10k": 0.524,
+        "linear_fc": 1.53,
+        "sarc_donors_det_pct": [
+          24.1,
+          46.1,
+          34.9
+        ],
+        "ctrl_det_pct": 6.7,
+        "log1p_ratio_legacy": 2.53
+      },
+      "HDAC9": {
+        "sarc_donors_cp10k": [
+          0.215,
+          0.126,
+          0.067
+        ],
+        "sarc_mean_cp10k": 0.136,
+        "ctrl_cp10k": 0.248,
+        "linear_fc": 0.55,
+        "sarc_donors_det_pct": [
+          13.8,
+          14.4,
+          4.6
+        ],
+        "ctrl_det_pct": 3.8,
+        "log1p_ratio_legacy": 1.04
+      },
+      "PRKN": {
+        "sarc_donors_cp10k": [
+          0.363,
+          0.147,
+          0.152
+        ],
+        "sarc_mean_cp10k": 0.221,
+        "ctrl_cp10k": 0.293,
+        "linear_fc": 0.76,
+        "sarc_donors_det_pct": [
+          14.8,
+          15.0,
+          6.1
+        ],
+        "ctrl_det_pct": 4.5,
+        "log1p_ratio_legacy": 1.13
+      }
+    },
+    "exact_4cohort_qc_spots": 87428,
+    "exact_6cohort_unique_sections": 58,
+    "exact_6cohort_unique_qc_spots": 143424
+  },
+  "gse296682_pub24_v2": {
+    "n_donors": 24,
+    "n_cells": 92164,
+    "excluded_donor": "RZ734_5B (107 cells, sole female HP)",
+    "substates": {
+      "PLA2G7": {
+        "Alveolar macrophage": {
+          "n_cells": 49307,
+          "mean_l1p": 0.037,
+          "det_pct": 4.5
+        },
+        "MLM0": {
+          "n_cells": 7686,
+          "mean_l1p": 0.135,
+          "det_pct": 12.3
+        },
+        "MLM1": {
+          "n_cells": 4313,
+          "mean_l1p": 0.242,
+          "det_pct": 18.6
+        },
+        "CCL2hi MLM": {
+          "n_cells": 1420,
+          "mean_l1p": 0.58,
+          "det_pct": 38.0
+        },
+        "IL1Bhi MLM": {
+          "n_cells": 1737,
+          "mean_l1p": 0.386,
+          "det_pct": 33.7
+        },
+        "CXCL10hi MLM": {
+          "n_cells": 1424,
+          "mean_l1p": 0.278,
+          "det_pct": 24.6
+        },
+        "SPP1hi MLM": {
+          "n_cells": 1168,
+          "mean_l1p": 0.706,
+          "det_pct": 47.5
+        },
+        "ILM0": {
+          "n_cells": 1202,
+          "mean_l1p": 0.745,
+          "det_pct": 56.9
+        }
+      },
+      "CHIT1": {
+        "Alveolar macrophage": {
+          "n_cells": 49307,
+          "mean_l1p": 0.027,
+          "det_pct": 3.1
+        },
+        "MLM0": {
+          "n_cells": 7686,
+          "mean_l1p": 0.028,
+          "det_pct": 2.4
+        },
+        "MLM1": {
+          "n_cells": 4313,
+          "mean_l1p": 0.015,
+          "det_pct": 1.4
+        },
+        "CCL2hi MLM": {
+          "n_cells": 1420,
+          "mean_l1p": 0.021,
+          "det_pct": 1.8
+        },
+        "IL1Bhi MLM": {
+          "n_cells": 1737,
+          "mean_l1p": 0.026,
+          "det_pct": 2.7
+        },
+        "CXCL10hi MLM": {
+          "n_cells": 1424,
+          "mean_l1p": 0.043,
+          "det_pct": 3.9
+        },
+        "SPP1hi MLM": {
+          "n_cells": 1168,
+          "mean_l1p": 0.634,
+          "det_pct": 29.2
+        },
+        "ILM0": {
+          "n_cells": 1202,
+          "mean_l1p": 0.685,
+          "det_pct": 34.9
+        }
+      },
+      "SPP1": {
+        "Alveolar macrophage": {
+          "n_cells": 49307,
+          "mean_l1p": 0.015,
+          "det_pct": 1.6
+        },
+        "MLM0": {
+          "n_cells": 7686,
+          "mean_l1p": 0.031,
+          "det_pct": 2.5
+        },
+        "MLM1": {
+          "n_cells": 4313,
+          "mean_l1p": 0.066,
+          "det_pct": 4.4
+        },
+        "CCL2hi MLM": {
+          "n_cells": 1420,
+          "mean_l1p": 0.264,
+          "det_pct": 15.2
+        },
+        "IL1Bhi MLM": {
+          "n_cells": 1737,
+          "mean_l1p": 0.119,
+          "det_pct": 8.7
+        },
+        "CXCL10hi MLM": {
+          "n_cells": 1424,
+          "mean_l1p": 0.049,
+          "det_pct": 3.4
+        },
+        "SPP1hi MLM": {
+          "n_cells": 1168,
+          "mean_l1p": 3.594,
+          "det_pct": 93.0
+        },
+        "ILM0": {
+          "n_cells": 1202,
+          "mean_l1p": 0.087,
+          "det_pct": 8.2
+        }
+      },
+      "MMP9": {
+        "Alveolar macrophage": {
+          "n_cells": 49307,
+          "mean_l1p": 0.002,
+          "det_pct": 0.1
+        },
+        "MLM0": {
+          "n_cells": 7686,
+          "mean_l1p": 0.005,
+          "det_pct": 0.4
+        },
+        "MLM1": {
+          "n_cells": 4313,
+          "mean_l1p": 0.025,
+          "det_pct": 1.8
+        },
+        "CCL2hi MLM": {
+          "n_cells": 1420,
+          "mean_l1p": 0.068,
+          "det_pct": 4.7
+        },
+        "IL1Bhi MLM": {
+          "n_cells": 1737,
+          "mean_l1p": 0.059,
+          "det_pct": 5.8
+        },
+        "CXCL10hi MLM": {
+          "n_cells": 1424,
+          "mean_l1p": 0.038,
+          "det_pct": 2.9
+        },
+        "SPP1hi MLM": {
+          "n_cells": 1168,
+          "mean_l1p": 0.589,
+          "det_pct": 27.7
+        },
+        "ILM0": {
+          "n_cells": 1202,
+          "mean_l1p": 0.084,
+          "det_pct": 6.5
+        }
+      },
+      "CYP27B1": {
+        "Alveolar macrophage": {
+          "n_cells": 49307,
+          "mean_l1p": 0.001,
+          "det_pct": 0.2
+        },
+        "MLM0": {
+          "n_cells": 7686,
+          "mean_l1p": 0.002,
+          "det_pct": 0.3
+        },
+        "MLM1": {
+          "n_cells": 4313,
+          "mean_l1p": 0.005,
+          "det_pct": 0.4
+        },
+        "CCL2hi MLM": {
+          "n_cells": 1420,
+          "mean_l1p": 0.004,
+          "det_pct": 0.6
+        },
+        "IL1Bhi MLM": {
+          "n_cells": 1737,
+          "mean_l1p": 0.005,
+          "det_pct": 0.7
+        },
+        "CXCL10hi MLM": {
+          "n_cells": 1424,
+          "mean_l1p": 0.018,
+          "det_pct": 2.0
+        },
+        "SPP1hi MLM": {
+          "n_cells": 1168,
+          "mean_l1p": 0.022,
+          "det_pct": 2.6
+        },
+        "ILM0": {
+          "n_cells": 1202,
+          "mean_l1p": 0.008,
+          "det_pct": 1.4
+        }
+      },
+      "GPNMB": {
+        "Alveolar macrophage": {
+          "n_cells": 49307,
+          "mean_l1p": 1.377,
+          "det_pct": 84.5
+        },
+        "MLM0": {
+          "n_cells": 7686,
+          "mean_l1p": 1.094,
+          "det_pct": 68.6
+        },
+        "MLM1": {
+          "n_cells": 4313,
+          "mean_l1p": 0.845,
+          "det_pct": 54.6
+        },
+        "CCL2hi MLM": {
+          "n_cells": 1420,
+          "mean_l1p": 1.418,
+          "det_pct": 70.8
+        },
+        "IL1Bhi MLM": {
+          "n_cells": 1737,
+          "mean_l1p": 0.966,
+          "det_pct": 62.5
+        },
+        "CXCL10hi MLM": {
+          "n_cells": 1424,
+          "mean_l1p": 1.42,
+          "det_pct": 80.8
+        },
+        "SPP1hi MLM": {
+          "n_cells": 1168,
+          "mean_l1p": 1.916,
+          "det_pct": 85.2
+        },
+        "ILM0": {
+          "n_cells": 1202,
+          "mean_l1p": 2.577,
+          "det_pct": 97.4
+        }
+      },
+      "CD40": {
+        "Alveolar macrophage": {
+          "n_cells": 49307,
+          "mean_l1p": 0.23,
+          "det_pct": 31.2
+        },
+        "MLM0": {
+          "n_cells": 7686,
+          "mean_l1p": 0.113,
+          "det_pct": 12.8
+        },
+        "MLM1": {
+          "n_cells": 4313,
+          "mean_l1p": 0.275,
+          "det_pct": 25.8
+        },
+        "CCL2hi MLM": {
+          "n_cells": 1420,
+          "mean_l1p": 0.249,
+          "det_pct": 23.0
+        },
+        "IL1Bhi MLM": {
+          "n_cells": 1737,
+          "mean_l1p": 0.236,
+          "det_pct": 30.3
+        },
+        "CXCL10hi MLM": {
+          "n_cells": 1424,
+          "mean_l1p": 0.627,
+          "det_pct": 60.6
+        },
+        "SPP1hi MLM": {
+          "n_cells": 1168,
+          "mean_l1p": 0.218,
+          "det_pct": 24.1
+        },
+        "ILM0": {
+          "n_cells": 1202,
+          "mean_l1p": 0.222,
+          "det_pct": 28.0
+        }
+      },
+      "SLAMF7": {
+        "Alveolar macrophage": {
+          "n_cells": 49307,
+          "mean_l1p": 0.012,
+          "det_pct": 1.6
+        },
+        "MLM0": {
+          "n_cells": 7686,
+          "mean_l1p": 0.013,
+          "det_pct": 1.3
+        },
+        "MLM1": {
+          "n_cells": 4313,
+          "mean_l1p": 0.066,
+          "det_pct": 5.6
+        },
+        "CCL2hi MLM": {
+          "n_cells": 1420,
+          "mean_l1p": 0.096,
+          "det_pct": 7.7
+        },
+        "IL1Bhi MLM": {
+          "n_cells": 1737,
+          "mean_l1p": 0.131,
+          "det_pct": 13.4
+        },
+        "CXCL10hi MLM": {
+          "n_cells": 1424,
+          "mean_l1p": 0.523,
+          "det_pct": 42.4
+        },
+        "SPP1hi MLM": {
+          "n_cells": 1168,
+          "mean_l1p": 0.199,
+          "det_pct": 17.0
+        },
+        "ILM0": {
+          "n_cells": 1202,
+          "mean_l1p": 0.369,
+          "det_pct": 37.5
+        }
+      },
+      "STAT1": {
+        "Alveolar macrophage": {
+          "n_cells": 49307,
+          "mean_l1p": 0.643,
+          "det_pct": 61.2
+        },
+        "MLM0": {
+          "n_cells": 7686,
+          "mean_l1p": 0.653,
+          "det_pct": 51.3
+        },
+        "MLM1": {
+          "n_cells": 4313,
+          "mean_l1p": 0.746,
+          "det_pct": 52.0
+        },
+        "CCL2hi MLM": {
+          "n_cells": 1420,
+          "mean_l1p": 0.774,
+          "det_pct": 50.3
+        },
+        "IL1Bhi MLM": {
+          "n_cells": 1737,
+          "mean_l1p": 0.797,
+          "det_pct": 62.5
+        },
+        "CXCL10hi MLM": {
+          "n_cells": 1424,
+          "mean_l1p": 1.861,
+          "det_pct": 94.7
+        },
+        "SPP1hi MLM": {
+          "n_cells": 1168,
+          "mean_l1p": 0.587,
+          "det_pct": 47.2
+        },
+        "ILM0": {
+          "n_cells": 1202,
+          "mean_l1p": 1.773,
+          "det_pct": 89.4
+        }
+      },
+      "GBP1": {
+        "Alveolar macrophage": {
+          "n_cells": 49307,
+          "mean_l1p": 0.416,
+          "det_pct": 45.1
+        },
+        "MLM0": {
+          "n_cells": 7686,
+          "mean_l1p": 0.288,
+          "det_pct": 26.6
+        },
+        "MLM1": {
+          "n_cells": 4313,
+          "mean_l1p": 0.388,
+          "det_pct": 31.5
+        },
+        "CCL2hi MLM": {
+          "n_cells": 1420,
+          "mean_l1p": 0.381,
+          "det_pct": 29.2
+        },
+        "IL1Bhi MLM": {
+          "n_cells": 1737,
+          "mean_l1p": 0.421,
+          "det_pct": 37.0
+        },
+        "CXCL10hi MLM": {
+          "n_cells": 1424,
+          "mean_l1p": 1.998,
+          "det_pct": 93.4
+        },
+        "SPP1hi MLM": {
+          "n_cells": 1168,
+          "mean_l1p": 0.217,
+          "det_pct": 21.9
+        },
+        "ILM0": {
+          "n_cells": 1202,
+          "mean_l1p": 0.749,
+          "det_pct": 62.1
+        }
+      },
+      "CXCL10": {
+        "Alveolar macrophage": {
+          "n_cells": 49307,
+          "mean_l1p": 0.032,
+          "det_pct": 3.1
+        },
+        "MLM0": {
+          "n_cells": 7686,
+          "mean_l1p": 0.009,
+          "det_pct": 0.9
+        },
+        "MLM1": {
+          "n_cells": 4313,
+          "mean_l1p": 0.086,
+          "det_pct": 6.3
+        },
+        "CCL2hi MLM": {
+          "n_cells": 1420,
+          "mean_l1p": 0.162,
+          "det_pct": 8.5
+        },
+        "IL1Bhi MLM": {
+          "n_cells": 1737,
+          "mean_l1p": 0.079,
+          "det_pct": 6.0
+        },
+        "CXCL10hi MLM": {
+          "n_cells": 1424,
+          "mean_l1p": 2.587,
+          "det_pct": 86.8
+        },
+        "SPP1hi MLM": {
+          "n_cells": 1168,
+          "mean_l1p": 0.039,
+          "det_pct": 2.8
+        },
+        "ILM0": {
+          "n_cells": 1202,
+          "mean_l1p": 0.13,
+          "det_pct": 11.0
+        }
+      },
+      "PSAP": {
+        "Alveolar macrophage": {
+          "n_cells": 49307,
+          "mean_l1p": 2.596,
+          "det_pct": 98.9
+        },
+        "MLM0": {
+          "n_cells": 7686,
+          "mean_l1p": 2.224,
+          "det_pct": 94.5
+        },
+        "MLM1": {
+          "n_cells": 4313,
+          "mean_l1p": 2.22,
+          "det_pct": 93.8
+        },
+        "CCL2hi MLM": {
+          "n_cells": 1420,
+          "mean_l1p": 2.591,
+          "det_pct": 95.9
+        },
+        "IL1Bhi MLM": {
+          "n_cells": 1737,
+          "mean_l1p": 2.199,
+          "det_pct": 97.4
+        },
+        "CXCL10hi MLM": {
+          "n_cells": 1424,
+          "mean_l1p": 2.754,
+          "det_pct": 98.9
+        },
+        "SPP1hi MLM": {
+          "n_cells": 1168,
+          "mean_l1p": 2.821,
+          "det_pct": 97.9
+        },
+        "ILM0": {
+          "n_cells": 1202,
+          "mean_l1p": 3.379,
+          "det_pct": 99.8
+        }
+      }
+    },
+    "within_donor_pla2g7": {
+      "n_donors": 24,
+      "n_favor_spp1_det": 24,
+      "n_favor_spp1_mean_l1p": 24,
+      "n_favor_spp1_pb_cp10k": 24,
+      "median_am_det_pct": 4.6,
+      "median_spp1_det_pct": 49.2,
+      "wilcoxon_det_p": 1.82e-05,
+      "sarcoidosis_n_donors": 4,
+      "sarcoidosis_am_pos": 441,
+      "sarcoidosis_am_n": 11777,
+      "sarcoidosis_am_det_pct": 3.7,
+      "sarcoidosis_spp1_pos": 22,
+      "sarcoidosis_spp1_n": 40,
+      "sarcoidosis_spp1_det_pct": 55.0,
+      "sarcoidosis_spp1_cells_per_donor_range": [
+        6,
+        15
+      ],
+      "per_donor": [
+        {
+          "donor": "B12_RZ725",
+          "disease": "Sarcoidosis",
+          "am_n": 2695,
+          "am_pos": 51,
+          "am_det_pct": 1.9,
+          "am_mean_l1p": 0.017,
+          "am_pb_cp10k": 0.0306,
+          "spp1_n": 9,
+          "spp1_pos": 3,
+          "spp1_det_pct": 33.3,
+          "spp1_mean_l1p": 0.4649,
+          "spp1_pb_cp10k": 1.2841,
+          "favor_spp1_det": true,
+          "favor_spp1_mean": true,
+          "favor_spp1_cp10k": true
+        },
+        {
+          "donor": "B1_RZ725",
+          "disease": "HP",
+          "am_n": 10,
+          "am_pos": 2,
+          "am_det_pct": 20.0,
+          "am_mean_l1p": 0.3717,
+          "am_pb_cp10k": 1.1151,
+          "spp1_n": 6,
+          "spp1_pos": 4,
+          "spp1_det_pct": 66.7,
+          "spp1_mean_l1p": 0.7694,
+          "spp1_pb_cp10k": 1.7907,
+          "favor_spp1_det": true,
+          "favor_spp1_mean": true,
+          "favor_spp1_cp10k": true
+        },
+        {
+          "donor": "B2_RZ725",
+          "disease": "Silicosis",
+          "am_n": 323,
+          "am_pos": 46,
+          "am_det_pct": 14.2,
+          "am_mean_l1p": 0.1686,
+          "am_pb_cp10k": 0.3848,
+          "spp1_n": 41,
+          "spp1_pos": 18,
+          "spp1_det_pct": 43.9,
+          "spp1_mean_l1p": 0.784,
+          "spp1_pb_cp10k": 2.9816,
+          "favor_spp1_det": true,
+          "favor_spp1_mean": true,
+          "favor_spp1_cp10k": true
+        },
+        {
+          "donor": "B3_RZ725",
+          "disease": "IPF",
+          "am_n": 1479,
+          "am_pos": 13,
+          "am_det_pct": 0.9,
+          "am_mean_l1p": 0.0074,
+          "am_pb_cp10k": 0.0145,
+          "spp1_n": 8,
+          "spp1_pos": 2,
+          "spp1_det_pct": 25.0,
+          "spp1_mean_l1p": 0.3576,
+          "spp1_pb_cp10k": 0.4586,
+          "favor_spp1_det": true,
+          "favor_spp1_mean": true,
+          "favor_spp1_cp10k": true
+        },
+        {
+          "donor": "B5_RZ725",
+          "disease": "SR-ILD",
+          "am_n": 470,
+          "am_pos": 31,
+          "am_det_pct": 6.6,
+          "am_mean_l1p": 0.0872,
+          "am_pb_cp10k": 0.1921,
+          "spp1_n": 7,
+          "spp1_pos": 5,
+          "spp1_det_pct": 71.4,
+          "spp1_mean_l1p": 1.3336,
+          "spp1_pb_cp10k": 4.2944,
+          "favor_spp1_det": true,
+          "favor_spp1_mean": true,
+          "favor_spp1_cp10k": true
+        },
+        {
+          "donor": "B6_RZ725",
+          "disease": "Silicosis",
+          "am_n": 782,
+          "am_pos": 52,
+          "am_det_pct": 6.6,
+          "am_mean_l1p": 0.072,
+          "am_pb_cp10k": 0.1555,
+          "spp1_n": 21,
+          "spp1_pos": 8,
+          "spp1_det_pct": 38.1,
+          "spp1_mean_l1p": 0.4601,
+          "spp1_pb_cp10k": 0.9469,
+          "favor_spp1_det": true,
+          "favor_spp1_mean": true,
+          "favor_spp1_cp10k": true
+        },
+        {
+          "donor": "B7_RZ725",
+          "disease": "Sarcoidosis",
+          "am_n": 1465,
+          "am_pos": 14,
+          "am_det_pct": 1.0,
+          "am_mean_l1p": 0.0082,
+          "am_pb_cp10k": 0.0184,
+          "spp1_n": 6,
+          "spp1_pos": 2,
+          "spp1_det_pct": 33.3,
+          "spp1_mean_l1p": 0.555,
+          "spp1_pb_cp10k": 1.5678,
+          "favor_spp1_det": true,
+          "favor_spp1_mean": true,
+          "favor_spp1_cp10k": true
+        },
+        {
+          "donor": "B8_RZ725",
+          "disease": "HP",
+          "am_n": 286,
+          "am_pos": 70,
+          "am_det_pct": 24.5,
+          "am_mean_l1p": 0.1993,
+          "am_pb_cp10k": 0.3957,
+          "spp1_n": 6,
+          "spp1_pos": 3,
+          "spp1_det_pct": 50.0,
+          "spp1_mean_l1p": 0.907,
+          "spp1_pb_cp10k": 3.5152,
+          "favor_spp1_det": true,
+          "favor_spp1_mean": true,
+          "favor_spp1_cp10k": true
+        },
+        {
+          "donor": "B9_RZ725",
+          "disease": "IPF",
+          "am_n": 2473,
+          "am_pos": 96,
+          "am_det_pct": 3.9,
+          "am_mean_l1p": 0.0375,
+          "am_pb_cp10k": 0.0872,
+          "spp1_n": 275,
+          "spp1_pos": 99,
+          "spp1_det_pct": 36.0,
+          "spp1_mean_l1p": 0.5801,
+          "spp1_pb_cp10k": 1.6284,
+          "favor_spp1_det": true,
+          "favor_spp1_mean": true,
+          "favor_spp1_cp10k": true
+        },
+        {
+          "donor": "BAL_scRNA_Sample10",
+          "disease": "Sarcoidosis",
+          "am_n": 5953,
+          "am_pos": 321,
+          "am_det_pct": 5.4,
+          "am_mean_l1p": 0.0432,
+          "am_pb_cp10k": 0.0839,
+          "spp1_n": 10,
+          "spp1_pos": 6,
+          "spp1_det_pct": 60.0,
+          "spp1_mean_l1p": 0.7216,
+          "spp1_pb_cp10k": 1.3079,
+          "favor_spp1_det": true,
+          "favor_spp1_mean": true,
+          "favor_spp1_cp10k": true
+        },
+        {
+          "donor": "BAL_scRNA_Sample15",
+          "disease": "NSIP",
+          "am_n": 5230,
+          "am_pos": 321,
+          "am_det_pct": 6.1,
+          "am_mean_l1p": 0.0488,
+          "am_pb_cp10k": 0.0895,
+          "spp1_n": 31,
+          "spp1_pos": 15,
+          "spp1_det_pct": 48.4,
+          "spp1_mean_l1p": 0.5784,
+          "spp1_pb_cp10k": 1.5145,
+          "favor_spp1_det": true,
+          "favor_spp1_mean": true,
+          "favor_spp1_cp10k": true
+        },
+        {
+          "donor": "BAL_scRNA_Sample18",
+          "disease": "IPF",
+          "am_n": 4135,
+          "am_pos": 168,
+          "am_det_pct": 4.1,
+          "am_mean_l1p": 0.0449,
+          "am_pb_cp10k": 0.0829,
+          "spp1_n": 494,
+          "spp1_pos": 251,
+          "spp1_det_pct": 50.8,
+          "spp1_mean_l1p": 0.7444,
+          "spp1_pb_cp10k": 2.127,
+          "favor_spp1_det": true,
+          "favor_spp1_mean": true,
+          "favor_spp1_cp10k": true
+        },
+        {
+          "donor": "BAL_scRNA_Sample3",
+          "disease": "IPF",
+          "am_n": 7293,
+          "am_pos": 44,
+          "am_det_pct": 0.6,
+          "am_mean_l1p": 0.0071,
+          "am_pb_cp10k": 0.0156,
+          "spp1_n": 14,
+          "spp1_pos": 6,
+          "spp1_det_pct": 42.9,
+          "spp1_mean_l1p": 0.9781,
+          "spp1_pb_cp10k": 4.5235,
+          "favor_spp1_det": true,
+          "favor_spp1_mean": true,
+          "favor_spp1_cp10k": true
+        },
+        {
+          "donor": "RZ734_10B",
+          "disease": "Sarcoidosis",
+          "am_n": 1664,
+          "am_pos": 55,
+          "am_det_pct": 3.3,
+          "am_mean_l1p": 0.0144,
+          "am_pb_cp10k": 0.0244,
+          "spp1_n": 15,
+          "spp1_pos": 11,
+          "spp1_det_pct": 73.3,
+          "spp1_mean_l1p": 0.9256,
+          "spp1_pb_cp10k": 2.1205,
+          "favor_spp1_det": true,
+          "favor_spp1_mean": true,
+          "favor_spp1_cp10k": true
+        },
+        {
+          "donor": "RZ734_11B",
+          "disease": "SR-ILD",
+          "am_n": 1239,
+          "am_pos": 30,
+          "am_det_pct": 2.4,
+          "am_mean_l1p": 0.0185,
+          "am_pb_cp10k": 0.0308,
+          "spp1_n": 16,
+          "spp1_pos": 5,
+          "spp1_det_pct": 31.2,
+          "spp1_mean_l1p": 0.4236,
+          "spp1_pb_cp10k": 0.8411,
+          "favor_spp1_det": true,
+          "favor_spp1_mean": true,
+          "favor_spp1_cp10k": true
+        },
+        {
+          "donor": "RZ734_12B",
+          "disease": "PPFE",
+          "am_n": 371,
+          "am_pos": 90,
+          "am_det_pct": 24.3,
+          "am_mean_l1p": 0.165,
+          "am_pb_cp10k": 0.279,
+          "spp1_n": 21,
+          "spp1_pos": 13,
+          "spp1_det_pct": 61.9,
+          "spp1_mean_l1p": 0.9518,
+          "spp1_pb_cp10k": 2.9981,
+          "favor_spp1_det": true,
+          "favor_spp1_mean": true,
+          "favor_spp1_cp10k": true
+        },
+        {
+          "donor": "RZ734_13B",
+          "disease": "IPF",
+          "am_n": 1430,
+          "am_pos": 49,
+          "am_det_pct": 3.4,
+          "am_mean_l1p": 0.0292,
+          "am_pb_cp10k": 0.0564,
+          "spp1_n": 3,
+          "spp1_pos": 1,
+          "spp1_det_pct": 33.3,
+          "spp1_mean_l1p": 0.7053,
+          "spp1_pb_cp10k": 0.5162,
+          "favor_spp1_det": true,
+          "favor_spp1_mean": true,
+          "favor_spp1_cp10k": true
+        },
+        {
+          "donor": "RZ734_14B",
+          "disease": "IPF",
+          "am_n": 3070,
+          "am_pos": 233,
+          "am_det_pct": 7.6,
+          "am_mean_l1p": 0.0545,
+          "am_pb_cp10k": 0.12,
+          "spp1_n": 88,
+          "spp1_pos": 55,
+          "spp1_det_pct": 62.5,
+          "spp1_mean_l1p": 0.9026,
+          "spp1_pb_cp10k": 3.3177,
+          "favor_spp1_det": true,
+          "favor_spp1_mean": true,
+          "favor_spp1_cp10k": true
+        },
+        {
+          "donor": "RZ734_15B",
+          "disease": "HP",
+          "am_n": 142,
+          "am_pos": 30,
+          "am_det_pct": 21.1,
+          "am_mean_l1p": 0.2161,
+          "am_pb_cp10k": 0.5325,
+          "spp1_n": 6,
+          "spp1_pos": 3,
+          "spp1_det_pct": 50.0,
+          "spp1_mean_l1p": 0.7034,
+          "spp1_pb_cp10k": 3.3356,
+          "favor_spp1_det": true,
+          "favor_spp1_mean": true,
+          "favor_spp1_cp10k": true
+        },
+        {
+          "donor": "RZ734_16B",
+          "disease": "IPF",
+          "am_n": 1964,
+          "am_pos": 72,
+          "am_det_pct": 3.7,
+          "am_mean_l1p": 0.0175,
+          "am_pb_cp10k": 0.0251,
+          "spp1_n": 22,
+          "spp1_pos": 10,
+          "spp1_det_pct": 45.5,
+          "spp1_mean_l1p": 0.4255,
+          "spp1_pb_cp10k": 0.8387,
+          "favor_spp1_det": true,
+          "favor_spp1_mean": true,
+          "favor_spp1_cp10k": true
+        },
+        {
+          "donor": "RZ734_1B",
+          "disease": "SR-ILD",
+          "am_n": 1108,
+          "am_pos": 177,
+          "am_det_pct": 16.0,
+          "am_mean_l1p": 0.1181,
+          "am_pb_cp10k": 0.1976,
+          "spp1_n": 11,
+          "spp1_pos": 6,
+          "spp1_det_pct": 54.5,
+          "spp1_mean_l1p": 0.6565,
+          "spp1_pb_cp10k": 1.392,
+          "favor_spp1_det": true,
+          "favor_spp1_mean": true,
+          "favor_spp1_cp10k": true
+        },
+        {
+          "donor": "RZ734_7B",
+          "disease": "IPF",
+          "am_n": 2993,
+          "am_pos": 154,
+          "am_det_pct": 5.1,
+          "am_mean_l1p": 0.0423,
+          "am_pb_cp10k": 0.0773,
+          "spp1_n": 23,
+          "spp1_pos": 13,
+          "spp1_det_pct": 56.5,
+          "spp1_mean_l1p": 1.1958,
+          "spp1_pb_cp10k": 5.9774,
+          "favor_spp1_det": true,
+          "favor_spp1_mean": true,
+          "favor_spp1_cp10k": true
+        },
+        {
+          "donor": "RZ734_8B",
+          "disease": "IPF",
+          "am_n": 2014,
+          "am_pos": 64,
+          "am_det_pct": 3.2,
+          "am_mean_l1p": 0.0144,
+          "am_pb_cp10k": 0.023,
+          "spp1_n": 22,
+          "spp1_pos": 12,
+          "spp1_det_pct": 54.5,
+          "spp1_mean_l1p": 0.5396,
+          "spp1_pb_cp10k": 0.9426,
+          "favor_spp1_det": true,
+          "favor_spp1_mean": true,
+          "favor_spp1_cp10k": true
+        },
+        {
+          "donor": "RZ734_9B",
+          "disease": "IPF",
+          "am_n": 718,
+          "am_pos": 15,
+          "am_det_pct": 2.1,
+          "am_mean_l1p": 0.0144,
+          "am_pb_cp10k": 0.0233,
+          "spp1_n": 13,
+          "spp1_pos": 4,
+          "spp1_det_pct": 30.8,
+          "spp1_mean_l1p": 0.3456,
+          "spp1_pb_cp10k": 0.5746,
+          "favor_spp1_det": true,
+          "favor_spp1_mean": true,
+          "favor_spp1_cp10k": true
+        }
+      ]
+    },
+    "macrophage_de": {
+      "n_sarc": 4,
+      "n_other": 20,
+      "n_ipf": 10,
+      "n_genes_tested": 9671,
+      "n_fdr_lt_010_vs_all": 0,
+      "min_fdr_vs_all": 0.5461,
+      "min_fdr_vs_ipf": 0.9975,
+      "targets": {
+        "PLA2G7": {
+          "g_vs_all": -0.85,
+          "loco_min_g": -0.87,
+          "p_vs_all": 0.0811,
+          "fdr_vs_all": 0.999,
+          "g_vs_ipf": -0.59,
+          "p_vs_ipf": 0.4535,
+          "fdr_vs_ipf": 0.997
+        },
+        "CTSK": {
+          "g_vs_all": -0.16,
+          "loco_min_g": -0.66,
+          "p_vs_all": 0.7941,
+          "fdr_vs_all": 0.999,
+          "g_vs_ipf": 0.18,
+          "p_vs_ipf": 1.0,
+          "fdr_vs_ipf": 1.0
+        },
+        "NUPR1": {
+          "g_vs_all": 1.41,
+          "loco_min_g": 1.07,
+          "p_vs_all": 0.0292,
+          "fdr_vs_all": 0.937,
+          "g_vs_ipf": 2.16,
+          "p_vs_ipf": 0.008,
+          "fdr_vs_ipf": 0.997
+        },
+        "PRKN": {
+          "g_vs_all": 2.13,
+          "loco_min_g": 1.65,
+          "p_vs_all": 0.0072,
+          "fdr_vs_all": 0.665,
+          "g_vs_ipf": 1.98,
+          "p_vs_ipf": 0.014,
+          "fdr_vs_ipf": 0.997
+        },
+        "CYP27A1": {
+          "g_vs_all": 1.82,
+          "loco_min_g": 1.58,
+          "p_vs_all": 0.0072,
+          "fdr_vs_all": 0.665,
+          "g_vs_ipf": 1.53,
+          "p_vs_ipf": 0.036,
+          "fdr_vs_ipf": 0.997
+        },
+        "PLD3": {
+          "g_vs_all": 0.71,
+          "loco_min_g": 0.43,
+          "p_vs_all": 0.135,
+          "fdr_vs_all": 0.999,
+          "g_vs_ipf": 1.39,
+          "p_vs_ipf": 0.0539,
+          "fdr_vs_ipf": 0.997
+        },
+        "LGALS3BP": {
+          "g_vs_all": 2.02,
+          "loco_min_g": 1.69,
+          "p_vs_all": 0.0023,
+          "fdr_vs_all": 0.546,
+          "g_vs_ipf": 1.84,
+          "p_vs_ipf": 0.024,
+          "fdr_vs_ipf": 0.997
+        },
+        "INHBA": {
+          "g_vs_all": 1.23,
+          "loco_min_g": 0.87,
+          "p_vs_all": 0.0555,
+          "fdr_vs_all": 0.999,
+          "g_vs_ipf": 0.7,
+          "p_vs_ipf": 0.3736,
+          "fdr_vs_ipf": 0.997
+        },
+        "HDAC9": {
+          "g_vs_all": -0.51,
+          "loco_min_g": -0.79,
+          "p_vs_all": 0.3881,
+          "fdr_vs_all": 0.999,
+          "g_vs_ipf": 0.14,
+          "p_vs_ipf": 0.8392,
+          "fdr_vs_ipf": 0.997
+        }
+      }
+    },
+    "tcell_de": {
+      "n_sarc": 4,
+      "n_other": 18,
+      "n_ipf": 8,
+      "n_genes_tested": 7957,
+      "n_fdr_lt_010_vs_all": 0,
+      "min_fdr_vs_all": 1.0,
+      "min_fdr_vs_ipf": 0.9742,
+      "targets": {
+        "HDAC9": {
+          "g_vs_all": 3.67,
+          "loco_min_g": 3.41,
+          "p_vs_all": 0.0005,
+          "fdr_vs_all": 1.0,
+          "g_vs_ipf": 3.44,
+          "p_vs_ipf": 0.004,
+          "fdr_vs_ipf": 0.974
+        },
+        "DAPK2": {
+          "g_vs_all": 1.03,
+          "loco_min_g": 0.9,
+          "p_vs_all": 0.0659,
+          "fdr_vs_all": 1.0,
+          "g_vs_ipf": 2.33,
+          "p_vs_ipf": 0.004,
+          "fdr_vs_ipf": 0.974
+        }
+      }
+    },
+    "sensitivity_25donor_macrophage_de": {
+      "n_sarc": 4,
+      "n_other": 21,
+      "n_ipf": 10,
+      "n_genes_tested": 9676,
+      "n_fdr_lt_010_vs_all": 0,
+      "min_fdr_vs_all": 0.6119,
+      "min_fdr_vs_ipf": 0.9975,
+      "targets": {
+        "PLA2G7": {
+          "g_vs_all": -0.88,
+          "loco_min_g": -0.91,
+          "p_vs_all": 0.0681,
+          "fdr_vs_all": 1.0,
+          "g_vs_ipf": -0.59,
+          "p_vs_ipf": 0.4535,
+          "fdr_vs_ipf": 0.998
+        },
+        "NUPR1": {
+          "g_vs_all": 1.28,
+          "loco_min_g": 0.95,
+          "p_vs_all": 0.0466,
+          "fdr_vs_all": 1.0,
+          "g_vs_ipf": 2.16,
+          "p_vs_ipf": 0.008,
+          "fdr_vs_ipf": 0.998
+        },
+        "PRKN": {
+          "g_vs_all": 1.99,
+          "loco_min_g": 1.49,
+          "p_vs_all": 0.006,
+          "fdr_vs_all": 0.727,
+          "g_vs_ipf": 1.98,
+          "p_vs_ipf": 0.014,
+          "fdr_vs_ipf": 0.998
+        },
+        "CYP27A1": {
+          "g_vs_all": 1.75,
+          "loco_min_g": 1.52,
+          "p_vs_all": 0.0084,
+          "fdr_vs_all": 0.78,
+          "g_vs_ipf": 1.53,
+          "p_vs_ipf": 0.036,
+          "fdr_vs_ipf": 0.998
+        },
+        "PLD3": {
+          "g_vs_all": 0.71,
+          "loco_min_g": 0.42,
+          "p_vs_all": 0.1537,
+          "fdr_vs_all": 1.0,
+          "g_vs_ipf": 1.39,
+          "p_vs_ipf": 0.0539,
+          "fdr_vs_ipf": 0.998
+        },
+        "LGALS3BP": {
+          "g_vs_all": 1.84,
+          "loco_min_g": 1.51,
+          "p_vs_all": 0.0043,
+          "fdr_vs_all": 0.7,
+          "g_vs_ipf": 1.84,
+          "p_vs_ipf": 0.024,
+          "fdr_vs_ipf": 0.998
+        },
+        "INHBA": {
+          "g_vs_all": 1.24,
+          "loco_min_g": 0.88,
+          "p_vs_all": 0.0568,
+          "fdr_vs_all": 1.0,
+          "g_vs_ipf": 0.7,
+          "p_vs_ipf": 0.3736,
+          "fdr_vs_ipf": 0.998
+        },
+        "HDAC9": {
+          "g_vs_all": -0.43,
+          "loco_min_g": -0.7,
+          "p_vs_all": 0.4964,
+          "fdr_vs_all": 1.0,
+          "g_vs_ipf": 0.14,
+          "p_vs_ipf": 0.8392,
+          "fdr_vs_ipf": 0.998
+        }
+      }
+    }
+  },
+  "grads_bal_v2": {
+    "qc_source": "Zenodo 23485914 sample_qc.tsv (matrix_tag == GSE109516_BAL & qc_pass == TRUE)",
+    "n_deposited_bal": 198,
+    "n_qc_bal": 190,
+    "n_paired_pbmc_bal_after_qc": 179,
+    "group_counts": {
+      "Multi-organ": 22,
+      "Non-acute, Stage I, untreated": 22,
+      "Stage II-III, treated": 30,
+      "Stage II-III, untreated": 39,
+      "Stage IV, treated": 17,
+      "Stage IV, untreated": 12,
+      "Acute Sarcoidosis, untreated": 14,
+      "Remitting, untreated": 34
+    },
+    "n_stage4_total": 29,
+    "n_stage4_un": 12,
+    "n_stage4_tr": 17,
+    "n_remitting": 34,
+    "n_stage23_total": 69,
+    "n_stage23_un": 39,
+    "n_stage23_tr": 30,
+    "n_untreated_scadding": 120,
+    "n_genes_tested": 12222,
+    "n_fdr05_stage4_vs_remit": 51,
+    "n_fdr05_untreated_scadding": 4,
+    "pla2g7_comparators": [
+      {
+        "contrast": "Stage IV vs. Remitting",
+        "n_a": 29,
+        "n_b": 34,
+        "hedges_g": 1.35,
+        "ci95_approx": [
+          0.81,
+          1.9
+        ],
+        "p_asymptotic": 2.486e-06,
+        "p_exact": 6.087e-07,
+        "bh_q": 0.0258,
+        "rank_g": 1,
+        "n_genes_q_lt_005": 51
+      },
+      {
+        "contrast": "Untreated Stage IV vs. Remitting",
+        "n_a": 12,
+        "n_b": 34,
+        "hedges_g": 1.29,
+        "ci95_approx": [
+          0.58,
+          2.0
+        ],
+        "p_asymptotic": 0.0005309,
+        "p_exact": 0.0002634,
+        "bh_q": 0.1908,
+        "rank_g": 9,
+        "n_genes_q_lt_005": 0
+      },
+      {
+        "contrast": "Stage IV vs. Stage II\u2013III",
+        "n_a": 29,
+        "n_b": 69,
+        "hedges_g": 0.69,
+        "ci95_approx": [
+          0.25,
+          1.14
+        ],
+        "p_asymptotic": 0.001578,
+        "p_exact": 0.001344,
+        "bh_q": 0.5161,
+        "rank_g": 16,
+        "n_genes_q_lt_005": 0
+      },
+      {
+        "contrast": "Untreated Stage IV vs. Untreated II\u2013III",
+        "n_a": 12,
+        "n_b": 39,
+        "hedges_g": 0.7,
+        "ci95_approx": [
+          0.04,
+          1.36
+        ],
+        "p_asymptotic": 0.03212,
+        "p_exact": 0.03081,
+        "bh_q": 0.9017,
+        "rank_g": 128,
+        "n_genes_q_lt_005": 0
+      },
+      {
+        "contrast": "Treated Stage IV vs. Treated II\u2013III",
+        "n_a": 17,
+        "n_b": 30,
+        "hedges_g": 0.64,
+        "ci95_approx": [
+          0.03,
+          1.25
+        ],
+        "p_asymptotic": 0.04278,
+        "p_exact": 0.04192,
+        "bh_q": 1.0,
+        "rank_g": 131,
+        "n_genes_q_lt_005": 0
+      },
+      {
+        "contrast": "Stage IV Treated vs. Untreated",
+        "n_a": 17,
+        "n_b": 12,
+        "hedges_g": 0.08,
+        "ci95_approx": [
+          -0.66,
+          0.82
+        ],
+        "p_asymptotic": 0.9823,
+        "p_exact": 0.9826,
+        "bh_q": 1.0,
+        "rank_g": 5147,
+        "n_genes_q_lt_005": 0
+      }
+    ],
+    "pla2g7_loo_63": {
+      "n_runs": 63,
+      "n_rank1": 60,
+      "n_rank2": 3,
+      "max_rank": 2,
+      "n_q_lt_005": 63,
+      "g_range": [
+        1.32,
+        1.49
+      ],
+      "q_range": [
+        0.007,
+        0.0442
+      ]
+    },
+    "pla2g7_covariate_sensitivity": {
+      "n_samples": 63,
+      "moore_genes": [
+        "SPP1",
+        "MMP9",
+        "CHI3L1",
+        "MARCKS"
+      ],
+      "broad_myeloid_genes": [
+        "CD68",
+        "CD14",
+        "CSF1R",
+        "TYROBP",
+        "FCER1G",
+        "AIF1",
+        "LYZ",
+        "MS4A6A"
+      ],
+      "r_pla2g7_moore": 0.786,
+      "r_pla2g7_broad": 0.292,
+      "beta_unadjusted_sd": 1.14,
+      "se_unadjusted": 0.21,
+      "p_unadjusted": 1.058e-06,
+      "beta_adj_moore_sd": 0.52,
+      "se_adj_moore": 0.17,
+      "p_adj_moore": 0.002797,
+      "beta_adj_broad_sd": 1.1,
+      "se_adj_broad": 0.2,
+      "p_adj_broad": 1.387e-06,
+      "stage4_vs_stage23_hc3": {
+        "n_samples": 98,
+        "unadjusted_sd": 0.672,
+        "unadjusted_ci95_hc3": [
+          0.2698,
+          1.0743
+        ],
+        "unadjusted_p_hc3": 0.00129,
+        "adj_moore_sd": 0.3761,
+        "adj_moore_ci95_hc3": [
+          0.1462,
+          0.6059
+        ],
+        "adj_moore_p_hc3": 0.001605,
+        "adj_moore_treatment_sd": 0.3593,
+        "adj_moore_treatment_ci95_hc3": [
+          0.1227,
+          0.5958
+        ],
+        "adj_moore_treatment_p_hc3": 0.003299
+      }
+    },
+    "targets": {
+      "PLA2G7": {
+        "rank_g": 1,
+        "s4_vs_rem_g": 1.35,
+        "s4_vs_rem_ci95_approx": [
+          0.81,
+          1.9
+        ],
+        "s4_vs_rem_p_asymp": 2.486e-06,
+        "s4_vs_rem_p_exact": 6.087e-07,
+        "s4_vs_rem_fdr": 0.0258,
+        "un_scad_rho": 0.27,
+        "un_scad_ci95": [
+          0.096,
+          0.429
+        ],
+        "un_scad_p": 0.00281,
+        "un_scad_fdr": 0.1516,
+        "s4_tr_vs_un_g": 0.08,
+        "s4_tr_vs_un_p_asymp": 0.982
+      },
+      "CHIT1": {
+        "rank_g": 2,
+        "s4_vs_rem_g": 1.29,
+        "s4_vs_rem_ci95_approx": [
+          0.75,
+          1.84
+        ],
+        "s4_vs_rem_p_asymp": 8.154e-06,
+        "s4_vs_rem_p_exact": 2.773e-06,
+        "s4_vs_rem_fdr": 0.0258,
+        "un_scad_rho": 0.304,
+        "un_scad_ci95": [
+          0.132,
+          0.458
+        ],
+        "un_scad_p": 0.0007309,
+        "un_scad_fdr": 0.0934,
+        "s4_tr_vs_un_g": -0.05,
+        "s4_tr_vs_un_p_asymp": 0.947
+      },
+      "CTSK": {
+        "rank_g": 33,
+        "s4_vs_rem_g": 0.96,
+        "s4_vs_rem_ci95_approx": [
+          0.44,
+          1.49
+        ],
+        "s4_vs_rem_p_asymp": 0.0005805,
+        "s4_vs_rem_p_exact": 0.0004263,
+        "s4_vs_rem_fdr": 0.0617,
+        "un_scad_rho": 0.258,
+        "un_scad_ci95": [
+          0.083,
+          0.418
+        ],
+        "un_scad_p": 0.004404,
+        "un_scad_fdr": 0.1717,
+        "s4_tr_vs_un_g": -0.29,
+        "s4_tr_vs_un_p_asymp": 0.278
+      },
+      "SPP1": {
+        "rank_g": 132,
+        "s4_vs_rem_g": 0.78,
+        "s4_vs_rem_ci95_approx": [
+          0.26,
+          1.29
+        ],
+        "s4_vs_rem_p_asymp": 0.006195,
+        "s4_vs_rem_p_exact": 0.005619,
+        "s4_vs_rem_fdr": 0.1459,
+        "un_scad_rho": 0.11,
+        "un_scad_ci95": [
+          -0.071,
+          0.284
+        ],
+        "un_scad_p": 0.2324,
+        "un_scad_fdr": 0.8341,
+        "s4_tr_vs_un_g": 0.36,
+        "s4_tr_vs_un_p_asymp": 0.388
+      },
+      "TGFBR1": {
+        "rank_g": 36,
+        "s4_vs_rem_g": 0.95,
+        "s4_vs_rem_ci95_approx": [
+          0.43,
+          1.47
+        ],
+        "s4_vs_rem_p_asymp": 0.0004727,
+        "s4_vs_rem_p_exact": 0.0003387,
+        "s4_vs_rem_fdr": 0.0596,
+        "un_scad_rho": 0.135,
+        "un_scad_ci95": [
+          -0.045,
+          0.307
+        ],
+        "un_scad_p": 0.1407,
+        "un_scad_fdr": 0.7208,
+        "s4_tr_vs_un_g": -0.21,
+        "s4_tr_vs_un_p_asymp": 0.642
+      },
+      "CCL2": {
+        "rank_g": 120,
+        "s4_vs_rem_g": 0.79,
+        "s4_vs_rem_ci95_approx": [
+          0.28,
+          1.31
+        ],
+        "s4_vs_rem_p_asymp": 0.0005516,
+        "s4_vs_rem_p_exact": 0.0004026,
+        "s4_vs_rem_fdr": 0.0613,
+        "un_scad_rho": 0.163,
+        "un_scad_ci95": [
+          -0.016,
+          0.333
+        ],
+        "un_scad_p": 0.07477,
+        "un_scad_fdr": 0.5715,
+        "s4_tr_vs_un_g": 0.26,
+        "s4_tr_vs_un_p_asymp": 0.642
+      },
+      "HIF1A": {
+        "rank_g": 73,
+        "s4_vs_rem_g": 0.86,
+        "s4_vs_rem_ci95_approx": [
+          0.34,
+          1.37
+        ],
+        "s4_vs_rem_p_asymp": 0.001963,
+        "s4_vs_rem_p_exact": 0.001633,
+        "s4_vs_rem_fdr": 0.0941,
+        "un_scad_rho": 0.187,
+        "un_scad_ci95": [
+          0.008,
+          0.355
+        ],
+        "un_scad_p": 0.04048,
+        "un_scad_fdr": 0.4414,
+        "s4_tr_vs_un_g": 0.13,
+        "s4_tr_vs_un_p_asymp": 0.947
+      },
+      "SLAMF7": {
+        "rank_g": 155,
+        "s4_vs_rem_g": 0.75,
+        "s4_vs_rem_ci95_approx": [
+          0.24,
+          1.26
+        ],
+        "s4_vs_rem_p_asymp": 0.006195,
+        "s4_vs_rem_p_exact": 0.005619,
+        "s4_vs_rem_fdr": 0.1459,
+        "un_scad_rho": 0.341,
+        "un_scad_ci95": [
+          0.173,
+          0.49
+        ],
+        "un_scad_p": 0.0001369,
+        "un_scad_fdr": 0.0631,
+        "s4_tr_vs_un_g": -0.74,
+        "s4_tr_vs_un_p_asymp": 0.08
+      },
+      "IFNG": {
+        "rank_g": 198,
+        "s4_vs_rem_g": 0.71,
+        "s4_vs_rem_ci95_approx": [
+          0.2,
+          1.22
+        ],
+        "s4_vs_rem_p_asymp": 0.003699,
+        "s4_vs_rem_p_exact": 0.003239,
+        "s4_vs_rem_fdr": 0.1225,
+        "un_scad_rho": 0.335,
+        "un_scad_ci95": [
+          0.166,
+          0.485
+        ],
+        "un_scad_p": 0.0001846,
+        "un_scad_fdr": 0.0631,
+        "s4_tr_vs_un_g": -1.09,
+        "s4_tr_vs_un_p_asymp": 0.002
+      },
+      "IL6": {
+        "rank_g": 1168,
+        "s4_vs_rem_g": 0.43,
+        "s4_vs_rem_ci95_approx": [
+          -0.07,
+          0.93
+        ],
+        "s4_vs_rem_p_asymp": 0.05615,
+        "s4_vs_rem_p_exact": 0.05575,
+        "s4_vs_rem_fdr": 0.3591,
+        "un_scad_rho": -0.075,
+        "un_scad_ci95": [
+          -0.251,
+          0.106
+        ],
+        "un_scad_p": 0.4154,
+        "un_scad_fdr": 0.9467,
+        "s4_tr_vs_un_g": -0.26,
+        "s4_tr_vs_un_p_asymp": 0.138
+      },
+      "HDAC9": {
+        "rank_g": 716,
+        "s4_vs_rem_g": 0.51,
+        "s4_vs_rem_ci95_approx": [
+          0.0,
+          1.01
+        ],
+        "s4_vs_rem_p_asymp": 0.007622,
+        "s4_vs_rem_p_exact": 0.007001,
+        "s4_vs_rem_fdr": 0.1598,
+        "un_scad_rho": 0.148,
+        "un_scad_ci95": [
+          -0.032,
+          0.319
+        ],
+        "un_scad_p": 0.1065,
+        "un_scad_fdr": 0.658,
+        "s4_tr_vs_un_g": 0.32,
+        "s4_tr_vs_un_p_asymp": 0.842
+      },
+      "NUPR1": {
+        "rank_g": 5538,
+        "s4_vs_rem_g": 0.07,
+        "s4_vs_rem_ci95_approx": [
+          -0.43,
+          0.57
+        ],
+        "s4_vs_rem_p_asymp": 0.5671,
+        "s4_vs_rem_p_exact": 0.5696,
+        "s4_vs_rem_fdr": 0.8147,
+        "un_scad_rho": 0.021,
+        "un_scad_ci95": [
+          -0.159,
+          0.2
+        ],
+        "un_scad_p": 0.8181,
+        "un_scad_fdr": 0.9946,
+        "s4_tr_vs_un_g": 0.08,
+        "s4_tr_vs_un_p_asymp": 1.0
+      }
+    }
+  },
+  "pdb_5i9i_darapladib": {
+    "pdb_id": "5I9I",
+    "ligand_id": "5HV",
+    "resolution_A": 2.7,
+    "n_contacts_le_4A": 20,
+    "contacts": [
+      {
+        "residue": "LEU153",
+        "res_num": 153,
+        "prot_atom": "N",
+        "lig_atom": "O68",
+        "dist_A": 2.63
+      },
+      {
+        "residue": "SER273",
+        "res_num": 273,
+        "prot_atom": "OG",
+        "lig_atom": "C67",
+        "dist_A": 2.75
+      },
+      {
+        "residue": "PHE274",
+        "res_num": 274,
+        "prot_atom": "N",
+        "lig_atom": "O68",
+        "dist_A": 2.82
+      },
+      {
+        "residue": "GLY154",
+        "res_num": 154,
+        "prot_atom": "O",
+        "lig_atom": "C78",
+        "dist_A": 3.02
+      },
+      {
+        "residue": "PHE357",
+        "res_num": 357,
+        "prot_atom": "CE1",
+        "lig_atom": "F48",
+        "dist_A": 3.17
+      },
+      {
+        "residue": "LEU121",
+        "res_num": 121,
+        "prot_atom": "CD2",
+        "lig_atom": "F48",
+        "dist_A": 3.19
+      },
+      {
+        "residue": "LEU107",
+        "res_num": 107,
+        "prot_atom": "CD2",
+        "lig_atom": "F81",
+        "dist_A": 3.25
+      },
+      {
+        "residue": "LEU159",
+        "res_num": 159,
+        "prot_atom": "CD1",
+        "lig_atom": "F81",
+        "dist_A": 3.26
+      },
+      {
+        "residue": "TRP298",
+        "res_num": 298,
+        "prot_atom": "CD2",
+        "lig_atom": "C63",
+        "dist_A": 3.33
+      },
+      {
+        "residue": "GLN352",
+        "res_num": 352,
+        "prot_atom": "NE2",
+        "lig_atom": "C34",
+        "dist_A": 3.35
+      },
+      {
+        "residue": "LEU111",
+        "res_num": 111,
+        "prot_atom": "CD2",
+        "lig_atom": "C32",
+        "dist_A": 3.36
+      },
+      {
+        "residue": "LEU369",
+        "res_num": 369,
+        "prot_atom": "CD2",
+        "lig_atom": "C39",
+        "dist_A": 3.46
+      },
+      {
+        "residue": "LEU371",
+        "res_num": 371,
+        "prot_atom": "CD1",
+        "lig_atom": "F47",
+        "dist_A": 3.46
+      },
+      {
+        "residue": "HIS351",
+        "res_num": 351,
+        "prot_atom": "CD2",
+        "lig_atom": "C52",
+        "dist_A": 3.52
+      },
+      {
+        "residue": "GLY152",
+        "res_num": 152,
+        "prot_atom": "C",
+        "lig_atom": "O68",
+        "dist_A": 3.53
+      },
+      {
+        "residue": "PHE110",
+        "res_num": 110,
+        "prot_atom": "CZ",
+        "lig_atom": "O51",
+        "dist_A": 3.55
+      },
+      {
+        "residue": "TYR160",
+        "res_num": 160,
+        "prot_atom": "OH",
+        "lig_atom": "C72",
+        "dist_A": 3.69
+      },
+      {
+        "residue": "ALA355",
+        "res_num": 355,
+        "prot_atom": "CB",
+        "lig_atom": "C84",
+        "dist_A": 3.87
+      },
+      {
+        "residue": "ALA155",
+        "res_num": 155,
+        "prot_atom": "N",
+        "lig_atom": "C76",
+        "dist_A": 3.94
+      },
+      {
+        "residue": "HIS272",
+        "res_num": 272,
+        "prot_atom": "CE1",
+        "lig_atom": "C72",
+        "dist_A": 3.96
+      },
+      {
+        "residue": "ASP296",
+        "res_num": 296,
+        "prot_atom": "O",
+        "lig_atom": "O68",
+        "dist_A": 6.88
+      },
+      {
+        "residue": "VAL279",
+        "res_num": 279,
+        "prot_atom": "N",
+        "lig_atom": "O68",
+        "dist_A": 10.75
+      }
+    ]
+  },
+  "phase3_safety_balanced_v2": {
+    "note": "Transcribed directly from STABILITY (NEJM 2014 Table 3), SOLID-TIMI 52 (JAMA 2014 Table 3), and ClinicalTrials.gov results tables; not re-derived from patient-level data.",
+    "randomized_total": 28854,
+    "safety_population_total": 28719,
+    "darapladib_safety_n": 14364,
+    "placebo_safety_n": 14355,
+    "endpoints": [
+      {
+        "endpoint": "Any Serious Adverse Event (SAE)",
+        "darapladib_n": 6302,
+        "darapladib_pct": 43.87,
+        "placebo_n": 6459,
+        "placebo_pct": 44.99,
+        "stability": "42.6% vs 43.7%",
+        "solid_timi": "45.5% vs 46.6%"
+      },
+      {
+        "endpoint": "All-Cause Mortality",
+        "darapladib_n": 958,
+        "darapladib_pct": 6.67,
+        "placebo_n": 980,
+        "placebo_pct": 6.83,
+        "stability": "7.3% vs 7.3%",
+        "solid_timi": "5.8% vs 6.2%"
+      },
+      {
+        "endpoint": "Discontinued Study Drug Due to AE",
+        "darapladib_n": 2663,
+        "darapladib_pct": 18.54,
+        "placebo_n": 1844,
+        "placebo_pct": 12.85,
+        "stability": "19.8% vs 13.5%",
+        "solid_timi": "17.0% vs 12.0%"
+      },
+      {
+        "endpoint": "Serious Renal Failure (Broad; Table 3)",
+        "darapladib_n": 196,
+        "darapladib_pct": 1.36,
+        "placebo_n": 155,
+        "placebo_pct": 1.08,
+        "stability": "1.5% vs 1.1% (HR 1.35, 95% CI 1.03\u20131.78)",
+        "solid_timi": "1.2% vs 1.0%"
+      },
+      {
+        "endpoint": "Serious Infections & Infestations (SOC)",
+        "darapladib_n": 1136,
+        "darapladib_pct": 7.91,
+        "placebo_n": 1201,
+        "placebo_pct": 8.37,
+        "stability": "Crude RR 0.945 (0.875\u20131.022)*",
+        "solid_timi": "Requires patient deduplication check"
+      },
+      {
+        "endpoint": "Pneumonia (SAE)",
+        "darapladib_n": 269,
+        "darapladib_pct": 1.87,
+        "placebo_n": 273,
+        "placebo_pct": 1.9,
+        "stability": "1.8% vs 2.0%",
+        "solid_timi": "2.0% vs 1.8%"
+      },
+      {
+        "endpoint": "Neoplasms / Malignancies (SOC)",
+        "darapladib_n": 727,
+        "darapladib_pct": 5.06,
+        "placebo_n": 741,
+        "placebo_pct": 5.16,
+        "stability": "Similar to placebo",
+        "solid_timi": "Similar to placebo"
+      },
+      {
+        "endpoint": "Diarrhea (Non-Serious)",
+        "darapladib_n": 1624,
+        "darapladib_pct": 11.31,
+        "placebo_n": 830,
+        "placebo_pct": 5.78,
+        "stability": "Primary GI tolerability driver",
+        "solid_timi": "Reversible"
+      },
+      {
+        "endpoint": "Abnormal Urine / Skin Odor (Non-Serious)",
+        "darapladib_n": 817,
+        "darapladib_pct": 5.69,
+        "placebo_n": 146,
+        "placebo_pct": 1.02,
+        "stability": "Urine 5.7% vs 1.0%; Skin 4.3% vs 0.4%",
+        "solid_timi": "Thiol metabolite odor"
+      }
+    ]
+  }
+}

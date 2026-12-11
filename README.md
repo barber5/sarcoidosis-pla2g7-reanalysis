@@ -54,6 +54,50 @@ The machine-readable tables in [`results/`](results/) are formatted to drop dire
 
 ---
 
+## Data Sources & Cohort Accounting
+
+Every public dataset and knowledgebase integrated across the 1-page note, 2-page brief, and full v3 technical monograph is itemized below with exact audited counts (specimen-level breakdown in [`results/specimen_manifest_v2.csv`](results/specimen_manifest_v2.csv); download paths in [`DATA_SOURCES.md`](DATA_SOURCES.md)).
+
+### Bulk & Sorted Human Transcriptomics
+
+| Accession / Resource | Description & Tissue / Modality | Audited Scale (*n*) | Role in Analysis |
+|---|---|---|---|
+| **[`GSE109516`](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE109516)** + **Zenodo [`23485914`](https://zenodo.org/records/23485914)** / [`23841240`](https://zenodo.org/records/23841240) | NIH GRADS bulk RNA-seq of human BAL and PBMC (*Vukmirovic et al.* 2021) | **`190` QC BAL profiles** (of `198` deposited; `12,222` genes), **`190` QC PBMC**, **`179` QC-paired PBMC+BAL participants**, `120` untreated w/ Scadding stage (`29` Stage IV [`12` Un, `17` Tr], `69` Stages II–III [`39` Un, `30` Tr], `34` Remitting, `22` Stage I Un, `14` Acute Un, `22` Multi-organ) | Primary genome-wide DEG screen, 6 clinical comparators, 63-run LOO, Moore 4-gene + steroid covariate models, PBMC↔BAL pairing |
+| **Zenodo [`23485914`](https://zenodo.org/records/23485914)** (`13` GEO series) | Harmonized case–control sarcoidosis whole blood, PBMC & BAL meta-analysis | **`627` QC profiles** across `13` series (`7` Whole Blood `n = 366`; `3` PBMC `n = 142`; `3` BAL `n = 119`) | Cross-compartment random-effects anatomical map (Monograph v3 Section 3) |
+| **[`GSE19314`](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE19314)**, **[`GSE37912`](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE37912)**, **[`GSE42826`](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE42826)** | External peripheral blood severity cohorts (*Koth et al.* 2011 & collaborators) | **`3` independent cohorts**, `102` sarcoidosis cases (`209` total QC samples incl. controls) | Peripheral blood severe-vs-mild consensus check (Plate 4B) |
+| **[`GSE174659`](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE174659)** | FACS-purified blood & BAL mononuclear phagocyte RNA-seq (*Lepzien et al.* 2021) | **`138` sorted myeloid profiles** (`62` sarcoidosis, `76` controls across `9` sorted blood/BAL subsets) | Cell-intrinsic monocyte vs. alveolar macrophage compartment comparison |
+
+### Single-Cell Transcriptomics (`106,239` Primary Cells)
+
+| Accession / Resource | Description & Tissue / Modality | Audited Scale (*n*) | Role in Analysis |
+|---|---|---|---|
+| **[`GSE296682`](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE296682)** | Human 7-ILD BAL 10x scRNA-seq (*Zhang et al.* 2026) | **`24` published male donors, `92,164` cells** (`4` sarcoidosis [`18,810` cells; `40` `SPP1hi` MLM], `10` IPF [`42,394`], `3` HP [`10,259`], `3` SR-ILD [`6,295`], `2` silicosis [`4,579`], `1` NSIP [`7,966`], `1` PPFE [`1,861`]); plus `25`-donor check (`92,271` cells, adding excluded 107-cell female HP `RZ734_5B`) | Within-donor `PLA2G7` localization (`24/24` donors) & unbiased macrophage/T-cell pseudobulk DE |
+| **[`GSE296399`](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE296399)** | Paired human pulmonary TB granuloma scRNA-seq (*Pyle et al.* 2025) | **`4` lung donors, `14,075` cells** (`8,540` TB macrophages) | Infectious granuloma single-cell comparator |
+
+### Spatial Transcriptomics (`58` Unique 10x Visium Sections, `143,424` Unique QC Spots)
+
+| Accession / Resource | Description & Tissue / Modality | Audited Scale (*n*) | Role in Analysis |
+|---|---|---|---|
+| **[`GSE288607`](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE288607)** ★ | Chronic pulmonary sarcoidosis 10x Visium (*Christian et al.* 2026) | **`9` patients (`9` sections), `34,494` QC spots**, `231` BFS granuloma cores | Primary lung granuloma BFS (`Ring 0 vs ≥4`) & leave-gene-out myeloid scoring |
+| **[`GSE262998`](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE262998)** ★ | Pulmonary sarcoidosis vs. healthy lung 10x Visium | **`4` sections (`3` sarcoidosis + `1` healthy control), `4,961` QC spots** | Descriptive linear CP10K fold-change vs. healthy lung (`PLA2G7 14.73×`) |
+| **[`GSE296400`](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE296400)** ★ | Human pulmonary TB granuloma 10x Visium (*Pyle et al.* 2025) | **`4` lung sections, `26,523` QC spots** | Infectious necrotizing granuloma spatial comparator |
+| **[`GSE285246`](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE285246)** ★ | Human IPF lung 10x Visium (`PRJNA1202105`; *Watanabe et al.* 2025) | **`3` donors (`JKPF1–3`), `9` true Visium sections, `21,450` QC spots** (`3` paired scRNA samples `GSM8699174–176`, `16,768` cells strictly excluded) | Tests myeloid niches (`+0.672`) vs. `COL1A1+/FN1+` fibroblastic foci (`−0.026`) |
+| **[`GSE314910`](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE314910)** | Cardiac sarcoidosis 10x Visium CytAssist (**non-granulomatous myocardium**; *Foong et al.* 2026) | **`9` patients (`12` sections), `42,503` QC spots**, `179` algorithmic myeloid regions | Cross-organ myeloid conservation & exploratory cross-sectional IS comparison |
+| **[`GSE192460`](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE192460)** | Cutaneous sarcoidosis 10x Visium (*Krausgruber et al.* 2023) | **`12` patients (`20` QC sections of `21`; 1 failed `<80` spots), `13,493` QC spots**, `73` granuloma cores | Longitudinal skin granuloma zonation & cross-organ correlation |
+
+*★ Harmonized 4-cohort whole-transcriptome Visium matrix reproduced directly in `scripts/run_reproducibility_audit.py` = `26` true Visium sections, `87,428` QC spots (`UMI ≥ 300`, leave-gene-out scoring).*
+
+### Germline Genetics, Proteomics Assay Mapping, Structural Biology & Clinical Safety
+
+| Accession / Resource | Description & Modality | Audited Scale (*n*) | Role in Analysis |
+|---|---|---|---|
+| **Open Targets** (`FINNGEN_R12_D3_SARCOIDOSIS`, `GCST90503482`, `GCST90832116`) + **AlphaGenome AVI** + **ClinVar** + **gnomAD v4** | Fine-mapped sarcoidosis GWAS credible sets (overlapping FinnGen `n = 497,722` / UKB / MVP `n = 1.54M`), *in silico* variant impact & evolutionary constraint | **`60` GWAS credible sets**, **`343` AVI-scored SNVs** (`296` GWAS + `47` ClinVar VUS/controls), **`31` genes** w/ gnomAD v4 `LOEUF` | Functional variant prioritization (e.g., `TNRC18`/`WIPI2` `rs748670681`) & LoF constraint context (Monograph v3 Section 4) |
+| **SomaLogic 11K Plasma Panel** (`example_data_v5.0_plasma.adat`) & *Shastry et al.* (2026) | SomaScan aptamer mapping & UCSF longitudinal CT pilot context (`n = 35` cases / `5` controls) | **`10,760` full panel analytes** (`2,006` filtered in published study); maps `PLA2G7` to **`PAFAH` (`SeqId 5015-15`, `SL003440`, `Q13093`)** | Concrete proteomics lookup key for UCSF / multi-center cohorts |
+| **RCSB PDB [`5I9I`](https://www.rcsb.org/structure/5I9I)** & **ChEMBL** (`CHEMBL204021`) | Authentic X-ray co-crystal of human Lp-PLA₂ + darapladib (`5HV`; *Liu et al.* 2016) | **`2.70 Å` structure**, **`20` chain A contacts `≤ 4.0 Å`** | Structural target-binding verification (replacing bicyclopentane analogue `5LP1`) |
+| **[`NCT00799903`](https://clinicaltrials.gov/study/NCT00799903)** (`STABILITY`) & **[`NCT01000727`](https://clinicaltrials.gov/study/NCT01000727)** (`SOLID-TIMI 52`) | Published Phase III CAD clinical trial safety tables (*NEJM* 2014; *JAMA* 2014) | **`28,719` safety-population patients** (`28,854` randomized: `14,364` darapladib vs. `14,355` placebo) | Balanced human safety context (neutral SAEs; AE stopping `18.5%` vs. `12.9%`; `STABILITY` renal failure HR `1.35`) |
+
+---
+
 ## Repository Structure
 
 ```text

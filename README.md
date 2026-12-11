@@ -14,9 +14,10 @@
 
 | Deliverable | Best For | File |
 |---|---|---|
+| **Standalone Technical Monograph (23 pp.)** | Full publication-style Intro, Methods & Datasets, Results, Discussion, 6 plates & 56 references (approachable for both specialists and general technical readers) | [`reports/PLA2G7_Sarcoidosis_MultiOmic_Monograph.pdf`](reports/PLA2G7_Sarcoidosis_MultiOmic_Monograph.pdf) |
 | **One-Page Research Discussion Note** | 60-second overview of the hypothesis, caveats, and proposed validation | [`reports/PLA2G7_Sarcoidosis_OnePage_Note_For_Dr_Koth.pdf`](reports/PLA2G7_Sarcoidosis_OnePage_Note_For_Dr_Koth.pdf) |
 | **Two-Page Research Brief** | Expanded summary including spatial cohorts, `PDB 5I9I`, and Phase III safety | [`reports/PLA2G7_Fibrotic_Sarcoidosis_Brief_For_Dr_Koth.pdf`](reports/PLA2G7_Fibrotic_Sarcoidosis_Brief_For_Dr_Koth.pdf) |
-| **Full Technical Monograph (v3, 19 pp.)** | Complete methods, all 6 plates, full tables, and 56 verified references | [`reports/Sarcoidosis_MultiOmic_Technical_Monograph_v3.pdf`](reports/Sarcoidosis_MultiOmic_Technical_Monograph_v3.pdf) |
+| **Technical Audit Supplement (v3, 19 pp.)** | Compact audit-focused technical supplement (original v3 archive) | [`reports/Sarcoidosis_MultiOmic_Technical_Monograph_v3.pdf`](reports/Sarcoidosis_MultiOmic_Technical_Monograph_v3.pdf) |
 | **High-Resolution Plates (1–6)** | Standalone PNG figures from the monograph | [`figures/`](figures/) |
 
 ![Multi-disease spatial, single-cell, and darapladib structural overview](figures/plate6_multidisease_scrna_darapladib.png)
@@ -48,7 +49,7 @@ The machine-readable tables in [`results/`](results/) are formatted to drop dire
 | **GRADS Closer Comparator** | `GSE109516` QC BAL (`n = 98`) | Stage IV (`29`) vs. Stages II–III (`69`): `g = +0.69` (`0.25–1.14`), `BH q = 0.516`, **Rank `#16`**; directionally consistent in untreated (`g = +0.70`) and treated (`g = +0.64`) subgroups | Much more modest separation against established pulmonary sarcoidosis |
 | **Macrophage-State Covariate Check** | `GSE109516` QC BAL (`n = 63` & `n = 98`) | Adjusting for *Moore et al.* 4-gene score (`SPP1`, `MMP9`, `CHI3L1`, `MARCKS`; `r = 0.79`): Stage IV vs. remitting `β` moves `1.14 → 0.52` SDs (`p = 0.0028`); Stage IV vs. II–III (+ corticosteroid adjustment) moves `+0.67 → +0.36` SDs (HC3 95% CI `+0.12` to `+0.60`, `p = 0.0033`) | Exploratory bulk-expression proxy; cannot establish causal mediation or separate cell fraction from per-cell activity |
 | **Human BAL scRNA-seq** | `GSE296682` (*Zhang et al.* 2026; `24` male donors, `92,164` cells) | **`24/24` donors** show higher `PLA2G7` in `SPP1hi MLM` than `Alveolar macrophage` (median detection `4.6% → 49.2%`, Wilcoxon `p = 1.19 × 10⁻⁷`); `4` sarcoidosis donors: `22/40` (`55.0%`) vs. `441/11,777` (`3.7%`) | Only `4` sarcoidosis donors (`40` `SPP1hi` cells); underpowered for cross-disease pseudobulk DE (`0` genes `< FDR 0.10`) |
-| **Lung Spatial Transcriptomics** | `4` cohorts (`26` true 10x Visium sections, `87,428` QC spots) | Leave-gene-out `PLA2G7` enrichment in sarcoidosis granuloma cores (`GSE288607` `231` BFS cores: `+0.937`; Top10/Bot50: `+0.836`), `GSE262998` (`14.73×` linear CP10K vs. control), TB granulomas (`GSE296400`: `+0.742`), and IPF myeloid niches (`+0.672` across `3` donors) — **absent in IPF fibroblastic foci** (`−0.026`) | Cross-sectional spatial localization; cannot prove paracrine causality without perturbation |
+| **Lung Spatial Transcriptomics** | `4` cohorts (`26` true 10x Visium sections, `87,428` QC spots) | Leave-gene-out `PLA2G7` enrichment in sarcoidosis granuloma cores (`GSE288607` `231` BFS cores: `+0.937`; Top10/Bot50: `+0.836`), `GSE262998` (`14.73×` linear CP10K vs. control), TB granulomas (`GSE296400`: `+1.30`), and IPF myeloid niches (`+0.672` across `3` donors) — **absent in IPF fibroblastic foci** (`−0.026`) | Cross-sectional spatial localization; cannot prove paracrine causality without perturbation |
 | **Structural & Preclinical Basis** | `PDB 5I9I` (`2.70 Å`, darapladib `5HV`); mouse models + Phase III CAD trials | `20` chain A contacts `≤ 4.0 Å`; darapladib reduces lung fibrosis in mouse silicosis (*Li et al.* 2025) and bleomycin (*Wang et al.* 2022); `28,719`-patient safety set neutral on overall SAEs (`43.9%` vs. `45.0%`) | `STABILITY` showed elevated serious renal failure (`HR 1.35`, `1.03–1.78`) and higher AE discontinuations (`18.5%` vs. `12.9%`); safety with sarcoidosis immunosuppressants is untested |
 | **Plasma Proteomics Mapping** | SomaScan 11K panel (`Shastry et al.` 2026) | `PLA2G7` maps to SomaScan 11K analyte **`PAFAH`** (**SeqId `5015-15`**, SomaId `SL003440`, UniProt `Q13093`) | Not present in the published filtered `Shastry et al.` analyte list; plasma protein abundance does not directly measure lung enzymatic activity |
 
@@ -107,6 +108,7 @@ sarcoidosis-pla2g7-reanalysis/
 ├── requirements.txt                  # Python dependencies
 ├── LICENSE                           # MIT License
 ├── reports/
+│   ├── PLA2G7_Sarcoidosis_MultiOmic_Monograph.pdf
 │   ├── PLA2G7_Sarcoidosis_OnePage_Note_For_Dr_Koth.pdf
 │   ├── PLA2G7_Fibrotic_Sarcoidosis_Brief_For_Dr_Koth.pdf
 │   └── Sarcoidosis_MultiOmic_Technical_Monograph_v3.pdf
